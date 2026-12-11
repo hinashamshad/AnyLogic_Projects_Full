@@ -1,0 +1,2 @@
+== Bank_Queue.alp: XML parsed; reference check: OK
+   javac on 38 extracted snippets + functions: OK

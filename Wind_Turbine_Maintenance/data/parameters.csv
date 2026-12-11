@@ -1,0 +1,18 @@
+name,value,unit,where_in_model,source
+turbines,10,agents,Main.turbines population,"10-风力涡轮机维护实验指导书.pdf, table 1"
+area,1000 x 600 px = 100 x 60 km,-,"Main environment, scale 100 px = 10 km",guide stage 1 step 1
+maintenance_centre,"(500, 300) px",-,Main.setTransportBase(),guide stage 2
+trucks,5,vehicles,Main parameter nTrucks,guide table 1
+truck_speed,50,km/h,Truck initial speed,guide table 1
+helicopters,2,vehicles,Main parameter nHelicopters,guide table 1
+helicopter_speed,200,km/h,Helicopter initial speed,guide table 1
+MTTF,250,hours,Turbine parameter; Operating -> Failure rate 1/MTTF,"guide table 1, stage 5"
+failure_rate_while_waiting,1/week(),per hour (1/168),ScheduledService -> Failure,"guide table 1, stage 5"
+serviceTimeout,2*week() = 336,hours,Turbine parameter; scheduledRepair recurrence,guide table 1
+first_scheduled_request,1 + getIndex()*day(),hours,scheduledRepair first occurrence,guide stage 5 step 4
+truck_service_time,10,hours,Transport Servicing timeout (AUTO),guide table 1
+helicopter_repair_time,"uniform(10, 20)",hours,Transport Servicing timeout (AVIA),guide table 1
+run_length,8760,hours,Simulation and HelicopterComparison stop time,guide stage 6
+comparison,"nHelicopters 1,2,3 x 10 replications",-,HelicopterComparison,guide stage 7
+model_time_unit,hour,-,Model properties,guide stage 1
+exportCSV,true (false in the comparison),boolean,Main parameter,project addition

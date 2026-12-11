@@ -1,0 +1,13 @@
+check,expected (see VALIDATION_PLAN.md),observed,pass_fail,anylogic_version_edition,date,notes
+A1 opens,,,,,,
+A2 builds,,,,,,
+A3 runs,,,,,,
+B1 staggered scheduled service,,,,,,
+B2 failures and helicopter dispatch,,,,,,
+B3 request tracking,,,,,,
+B4 FIFO queues,,,,,,
+B5 turbine count 10,,,,,,
+B6 mean failure-to-repair (2 heli),,,,,,
+C1 comparison 30 runs complete,,,,,,
+"C2 direction 1->2 large, 2->3 small",,,,,,
+C3 truck utilization ~0.06,,,,,,

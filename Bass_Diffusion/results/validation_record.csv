@@ -1,0 +1,9 @@
+check,expected (see VALIDATION_PLAN.md),observed,pass_fail,anylogic_version_edition,date,notes
+A1 opens,,,,,,
+A2 builds,,,,,,
+A3 runs and stops at t=10,,,,,,
+B1 conservation,,,,,,
+B2 default adoption curve,,,,,,
+B3 zero advertising gives zero adoption,,,,,,
+B4 advertising button,,,,,,
+B5 sweep 21 runs and direction,,,,,,

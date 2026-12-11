@@ -1,0 +1,1462 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+*************************************************
+	         AnyLogic Project File 
+*************************************************	         
+-->
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.2.3.201711301819" AlpVersion="8.0.4">
+<Model>
+	<Id>1521362387516</Id>
+	<Name><![CDATA[Bass_Diffusion]]></Name>
+	<EngineVersion>6</EngineVersion>
+	<JavaPackageName><![CDATA[bass_diffusion]]></JavaPackageName>
+	<ModelTimeUnit><![CDATA[Year]]></ModelTimeUnit>
+	<ActiveObjectClasses>
+		<!--   =========   Active Object Class   ========  -->
+		<ActiveObjectClass>
+			<Id>1521362387521</Id>
+			<Name><![CDATA[Main]]></Name>
+			<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+			<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+			<IconTopGroupPersistent>true</IconTopGroupPersistent>
+			<Generic>false</Generic>
+			<GenericParameter>
+				<Id>1521362387520</Id>
+				<Name><![CDATA[1521362387520]]></Name>
+				<GenericParameterValue Class="CodeValue">
+					<Code><![CDATA[T extends Agent]]></Code>
+				</GenericParameterValue>
+				<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+			</GenericParameter>
+			<FlowChartsUsage>ENTITY</FlowChartsUsage>
+			<SamplesToKeep>100</SamplesToKeep>
+			<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+			<ElementsLimitValue>100</ElementsLimitValue>
+			<MakeDefaultViewArea>true</MakeDefaultViewArea>
+			<SceneGridColor/>
+			<SceneBackgroundColor/>
+			<AgentProperties>
+	 			<SpaceType>CONTINUOUS</SpaceType>			
+				<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+				<RotateAnimationTowardsMovement>true</RotateAnimationTowardsMovement>
+				<RotateAnimationVertically>false</RotateAnimationVertically>
+				<VelocityCode Class="CodeUnitValue">
+					<Code><![CDATA[10]]></Code>
+					<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+				</VelocityCode>
+			</AgentProperties>
+			<EnvironmentProperties>
+					<EnableSteps>false</EnableSteps>
+					<StepDurationCode Class="CodeUnitValue">
+						<Code><![CDATA[1.0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</StepDurationCode>
+					<SpaceType>CONTINUOUS</SpaceType>
+					<WidthCode><![CDATA[500]]></WidthCode>
+					<HeightCode><![CDATA[500]]></HeightCode>
+					<ZHeightCode><![CDATA[0]]></ZHeightCode>
+					<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+					<RowsCountCode><![CDATA[100]]></RowsCountCode>
+					<NeigborhoodType>MOORE</NeigborhoodType>
+					<LayoutType>USER_DEF</LayoutType>
+					<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+					<NetworkType>USER_DEF</NetworkType>
+					<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+					<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+					<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+					<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+					<MCode><![CDATA[10]]></MCode>
+			</EnvironmentProperties>
+			<DatasetsCreationProperties>
+				<AutoCreate>true</AutoCreate>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1521446400000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[1]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</RecurrenceCode>
+			</DatasetsCreationProperties>
+			<ScaleRuler>
+				<Id>1521362387518</Id>
+				<Name><![CDATA[scale]]></Name>
+				<X>0</X><Y>-150</Y>
+				<PublicFlag>false</PublicFlag>
+				<PresentationFlag>false</PresentationFlag>
+				<ShowLabel>false</ShowLabel>
+				<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+				<Length>100</Length>
+				<Rotation>0</Rotation>
+				<ScaleType>BASED_ON_LENGTH</ScaleType>
+				<ModelLength>10</ModelLength>
+				<LengthUnits>METER</LengthUnits>
+				<Scale>10</Scale>
+				<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+			</ScaleRuler>
+			<ConnectionsId>1521362387517</ConnectionsId>
+			<Variables>
+				<Variable Class="AuxVariable">
+					<Id>1521362467502</Id>
+					<Name><![CDATA[SalesFromAd]]></Name>
+					<X>270</X><Y>250</Y>
+					<Label><X>-30</X><Y>-15</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties External="false" Constant="false" Array="false">
+						<Formula><![CDATA[AdEffectiveness * PotentialClients]]></Formula>
+						<Value><![CDATA[0]]></Value>
+						<Color/>
+					</Properties>
+
+				</Variable>
+				<Variable Class="AuxVariable">
+					<Id>1521362484115</Id>
+					<Name><![CDATA[SalesFromWOM]]></Name>
+					<X>430</X><Y>260</Y>
+					<Label><X>5</X><Y>25</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties External="false" Constant="false" Array="false">
+						<Formula><![CDATA[Clients * ContactRate * SalesFraction * PotentialClients / TotalPopulation]]></Formula>
+						<Value><![CDATA[0]]></Value>
+						<Color/>
+					</Properties>
+
+				</Variable>
+				<Variable Class="StockVariable">
+					<Id>1521362398030</Id>
+					<Name><![CDATA[PotentialClients]]></Name>
+					<X>150</X><Y>170</Y>
+					<Label><X>-30</X><Y>-35</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties Array="false">
+					<EquationStyle>classic</EquationStyle>
+					<Width>120</Width>
+					<Height>40</Height>
+						<InitialValue><![CDATA[TotalPopulation]]></InitialValue>
+						<Color/>
+					</Properties>
+				</Variable>
+				<Variable Class="StockVariable">
+					<Id>1521362420771</Id>
+					<Name><![CDATA[Clients]]></Name>
+					<X>570</X><Y>170</Y>
+					<Label><X>-20</X><Y>-30</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties Array="false">
+					<EquationStyle>classic</EquationStyle>
+					<Width>100</Width>
+					<Height>40</Height>
+						<InitialValue><![CDATA[0]]></InitialValue>
+						<Color/>
+					</Properties>
+				</Variable>
+				<Variable Class="Flow">
+					<Id>1521362430013</Id>
+					<Name><![CDATA[Sales]]></Name>
+					<X>150</X><Y>170</Y>
+					<Label><X>-15</X><Y>-20</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SourceId="1521362398030" TargetId="1521362420771" External="false" Constant="false" Array="false">
+						<Formula><![CDATA[SalesFromAd + SalesFromWOM]]></Formula>
+						<Color/>
+						<ValveIndex>1</ValveIndex>
+						<Points>
+							<Point><X>0</X><Y>0</Y></Point>
+							<Point><X>220</X><Y>0</Y></Point>
+							<Point><X>420</X><Y>0</Y></Point>
+						</Points>
+					</Properties>
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1521362512388</Id>
+					<Name><![CDATA[ContactRate]]></Name>
+					<X>550</X><Y>320</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[100]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1521362512386</Id>
+							<EditorContolType>SLIDER</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[200]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1521362527515</Id>
+					<Name><![CDATA[SalesFraction]]></Name>
+					<X>550</X><Y>280</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[0.011]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1521362527513</Id>
+							<EditorContolType>SLIDER</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[0.05]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+				<Variable Class="Parameter">
+					<Id>1521362544425</Id>
+					<Name><![CDATA[AdEffectiveness]]></Name>
+					<X>270</X><Y>300</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+						<Type><![CDATA[double]]></Type>
+						<UnitType><![CDATA[NONE]]></UnitType>
+						<SdArray>false</SdArray>
+						<DefaultValue Class="CodeValue">
+							<Code><![CDATA[0.015]]></Code>
+						</DefaultValue>
+						<ParameterEditor>
+							<Id>1521362544423</Id>
+							<EditorContolType>SLIDER</EditorContolType>
+							<MinSliderValue><![CDATA[0]]></MinSliderValue>
+							<MaxSliderValue><![CDATA[0.2]]></MaxSliderValue>
+							<DelimeterType>NO_DELIMETER</DelimeterType>
+						</ParameterEditor>
+					</Properties>                 
+				</Variable>
+			<Variable Class="Parameter">
+<Id>1765600000007</Id>
+<Name><![CDATA[TotalPopulation]]></Name>
+<X>150</X><Y>90</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[double]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[10000]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765600000014</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="Parameter">
+<Id>1765600000021</Id>
+<Name><![CDATA[exportCSV]]></Name>
+<X>150</X><Y>120</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[boolean]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[true]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765600000028</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765600000035</Id>
+<Name><![CDATA[csvStarted]]></Name>
+<X>150</X><Y>150</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable></Variables>
+			<Dependences>
+				<Link SourceId="1521362398030" TargetId="1521362467502" Polarity="+">
+					<Height>-36.714</Height>
+					<Polarity>+</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>120</X><Y>80</Y></Direction>
+					<Id>1521362560378</Id>
+					<Name><![CDATA[PotentialClients - SalesFromAd]]></Name>
+					<X>150</X><Y>170</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362467502" TargetId="1521362430013" Polarity="+">
+					<Height>-31.784</Height>
+					<Polarity>+</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>100</X><Y>-80</Y></Direction>
+					<Id>1521362570617</Id>
+					<Name><![CDATA[SalesFromAd - Sales]]></Name>
+					<X>270</X><Y>250</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362484115" TargetId="1521362430013" Polarity="null">
+					<Height>11.684</Height>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>-60</X><Y>-90</Y></Direction>
+					<Id>1521362578034</Id>
+					<Name><![CDATA[SalesFromWOM - Sales]]></Name>
+					<X>430</X><Y>260</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362420771" TargetId="1521362484115" Polarity="+">
+					<Height>20.0</Height>
+					<Polarity>+</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>-140</X><Y>90</Y></Direction>
+					<Id>1521362606249</Id>
+					<Name><![CDATA[Clients - SalesFromWOM]]></Name>
+					<X>570</X><Y>170</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362398030" TargetId="1521362484115" Polarity="-">
+					<Height>-104.756</Height>
+					<Polarity>-</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>280</X><Y>90</Y></Direction>
+					<Id>1521362618691</Id>
+					<Name><![CDATA[PotentialClients - SalesFromWOM]]></Name>
+					<X>150</X><Y>170</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362527515" TargetId="1521362484115" Polarity="+">
+					<Height>0.0</Height>
+					<Polarity>+</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>-120</X><Y>-20</Y></Direction>
+					<Id>1521362635999</Id>
+					<Name><![CDATA[SalesFraction - SalesFromWOM]]></Name>
+					<X>550</X><Y>280</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362512388" TargetId="1521362484115" Polarity="+">
+					<Height>48.129</Height>
+					<Polarity>+</Polarity>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>-120</X><Y>-60</Y></Direction>
+					<Id>1521362647042</Id>
+					<Name><![CDATA[ContactRate - SalesFromWOM]]></Name>
+					<X>550</X><Y>320</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1521362544425" TargetId="1521362467502" Polarity="null">
+					<Height>-3.976</Height>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>0</X><Y>-50</Y></Direction>
+					<Id>1521362663861</Id>
+					<Name><![CDATA[AdEffectiveness - SalesFromAd]]></Name>
+					<X>270</X><Y>300</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+			<Link SourceId="1765600000007" TargetId="1521362398030" Polarity="null">
+					<Height>0</Height>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>0</X><Y>70</Y></Direction>
+					<Id>1765600000056</Id>
+					<Name><![CDATA[TotalPopulation - PotentialClients]]></Name>
+					<X>150</X><Y>90</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				<Link SourceId="1765600000007" TargetId="1521362484115" Polarity="null">
+					<Height>0</Height>
+					<PolarityPosition>0.95</PolarityPosition>
+					<Direction><X>280</X><Y>170</Y></Direction>
+					<Id>1765600000063</Id>
+					<Name><![CDATA[TotalPopulation - SalesFromWOM]]></Name>
+					<X>150</X><Y>90</Y>
+					<Label><X>40</X><Y>-50</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<LineWidth>1</LineWidth>
+					<Delay>false</Delay>
+				</Link>
+				</Dependences>
+			<CausalLoops>
+				<CausalLoop Clockwise="false">
+					<Type><![CDATA[R]]></Type>
+					<Id>1521366787511</Id>
+					<Name><![CDATA[loop]]></Name>
+					<X>240</X><Y>190</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<Text><![CDATA[Marketing]]></Text>
+				</CausalLoop>
+				<CausalLoop Clockwise="false">
+					<Type><![CDATA[B]]></Type>
+					<Id>1521366821477</Id>
+					<Name><![CDATA[loop1]]></Name>
+					<X>310</X><Y>280</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<Color/>
+					<Text><![CDATA[]]></Text>
+				</CausalLoop>
+			</CausalLoops>
+			<Events><Event>
+<Id>1765600000049</Id>
+<Name><![CDATA[trajectoryExport]]></Name>
+<X>150</X><Y>210</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties TriggerType="timeout" Mode="cyclic">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</Timeout>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_YEAR]]></Unit>
+</Rate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[0.1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<Condition><![CDATA[false]]></Condition>
+</Properties>
+<Action><![CDATA[exportTrajectoryRow();]]></Action>
+</Event></Events><Functions><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765600000042</Id>
+<Name><![CDATA[exportTrajectoryRow]]></Name>
+<X>150</X><Y>180</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[if (!exportCSV) return;
+try {
+    java.io.File dir = new java.io.File("../results/anylogic");
+    dir.mkdirs();
+    java.io.File f = new java.io.File(dir, "bass_simulation_trajectory.csv");
+    boolean append = csvStarted;
+    java.io.PrintWriter w = new java.io.PrintWriter(new java.io.FileWriter(f, append));
+    if (!append) {
+        w.println("time_year,potential_clients,clients,sales,sales_from_ad,sales_from_wom,ad_effectiveness,total");
+        traceln("CSV results -> " + f.getAbsolutePath());
+    }
+    w.println((time()) + "," + (PotentialClients) + "," + (Clients) + "," + (Sales) + "," + (SalesFromAd) + "," + (SalesFromWOM) + "," + (AdEffectiveness) + "," + (PotentialClients + Clients));
+    w.close();
+    csvStarted = true;
+} catch (Exception e) {
+    traceln("CSV export to bass_simulation_trajectory.csv failed: " + e);
+}]]></Body>
+</Function></Functions><AnalysisData>
+    			<DataSet>
+					<Id>1521362932725</Id>
+					<Name><![CDATA[ClientsDS]]></Name>
+					<X>650</X><Y>180</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<AutoUpdate>true</AutoUpdate>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1521446400000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[0.1]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</RecurrenceCode>
+					<FreezeXAxis>true</FreezeXAxis>
+					<VerticalAxisExpression><![CDATA[Clients]]></VerticalAxisExpression>
+					<SamplesToKeep>200</SamplesToKeep>
+				</DataSet>
+    			<DataSet>
+					<Id>1521362988520</Id>
+					<Name><![CDATA[SalesDS]]></Name>
+					<X>340</X><Y>130</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<AutoUpdate>true</AutoUpdate>
+					<OccurrenceAtTime>true</OccurrenceAtTime>
+					<OccurrenceDate>1521446400000</OccurrenceDate>
+					<OccurrenceTime Class="CodeUnitValue">
+						<Code><![CDATA[0]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</OccurrenceTime>
+					<RecurrenceCode Class="CodeUnitValue">
+						<Code><![CDATA[0.1]]></Code>
+						<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+					</RecurrenceCode>
+					<FreezeXAxis>true</FreezeXAxis>
+					<VerticalAxisExpression><![CDATA[Sales]]></VerticalAxisExpression>
+					<SamplesToKeep>200</SamplesToKeep>
+				</DataSet>
+			</AnalysisData>
+			<AgentLinks>
+				<AgentLink>
+					<Id>1521362387517</Id>
+					<Name><![CDATA[connections]]></Name>
+					<X>50</X><Y>-50</Y>
+					<Label><X>15</X><Y>0</Y></Label>
+					<PublicFlag>false</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>true</ShowLabel>
+					<HandleReceiveInConnections>false</HandleReceiveInConnections>
+					<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+					<AgentLinkBidirectional>true</AgentLinkBidirectional>
+					<MessageType><![CDATA[Object]]></MessageType>
+					<LineStyle>SOLID</LineStyle>
+					<LineWidth>1</LineWidth>
+					<LineColor>-16777216</LineColor>
+					<LineZOrder>UNDER_AGENTS</LineZOrder>
+					<LineArrow>NONE</LineArrow>
+					<LineArrowPosition>END</LineArrowPosition>
+				</AgentLink>
+			</AgentLinks>
+
+
+
+		<Shapes><Text>
+<Id>1765600000070</Id>
+<Name><![CDATA[title]]></Name>
+<X>150</X><Y>20</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-12156236</Color>
+<Text><![CDATA[Bass diffusion (System Dynamics) - time unit: year]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>16</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text><Text>
+<Id>1765600000077</Id>
+<Name><![CDATA[checks]]></Name>
+<X>150</X><Y>380</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[checks]]></Text>
+<TextCode><![CDATA["PotentialClients + Clients = " + format(PotentialClients + Clients)
++ "   (TotalPopulation = " + format(TotalPopulation) + ")"
++ "\nConservation error = " + format(abs(PotentialClients + Clients - TotalPopulation))
++ "\nAdEffectiveness now = " + format(AdEffectiveness)]]></TextCode>
+<Font>
+<Name>SansSerif</Name>
+<Size>12</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text></Shapes><Controls><Control Type="Button">
+<EmbeddedIcon>false</EmbeddedIcon>
+<Id>1765600000084</Id>
+<Name><![CDATA[adOffButton]]></Name>
+<X>150</X><Y>440</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<BasicProperties Width="180" Height="30" AsObject="true">
+<EmbeddedIcon>false</EmbeddedIcon>
+<FillColor/>
+<TextColor/>
+<Enabled>true</Enabled>
+<EnableExpression><![CDATA[AdEffectiveness > 0]]></EnableExpression>
+<ActionCode><![CDATA[set_AdEffectiveness(0);]]></ActionCode>
+</BasicProperties>
+<ExtendedProperties>
+<Font Name="Dialog" Size="11" Style="0"/>
+<LabelText><![CDATA[Switch advertising OFF]]></LabelText>
+</ExtendedProperties>
+</Control></Controls><Charts><TimePlot>
+<Id>1765600000091</Id>
+<Name><![CDATA[stocksPlot]]></Name>
+<X>680</X><Y>20</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>true</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[0.1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>460</Width>
+<Height>260</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>380</Width>
+<Height>170</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>
+<TimeWindowUnits>MODEL_TIME_UNIT</TimeWindowUnits>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<DatasetExpression>
+<Title><![CDATA[PotentialClients]]></Title>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-14774017</Color>
+<Expression2><![CDATA[PotentialClients]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<DatasetExpression>
+<Title><![CDATA[Clients]]></Title>
+<Expression><![CDATA[my_dataset1]]></Expression>
+<Color>-29696</Color>
+<Expression2><![CDATA[Clients]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<SamplesToKeep>200</SamplesToKeep>
+<TimeWindowExpression><![CDATA[10]]></TimeWindowExpression>
+<FillAreaUnderLine>false</FillAreaUnderLine>
+<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
+</TimePlot><TimePlot>
+<Id>1765600000098</Id>
+<Name><![CDATA[salesPlot]]></Name>
+<X>680</X><Y>300</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>true</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[0.1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>460</Width>
+<Height>260</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>380</Width>
+<Height>170</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>
+<TimeWindowUnits>MODEL_TIME_UNIT</TimeWindowUnits>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<DatasetExpression>
+<Title><![CDATA[Sales]]></Title>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-16777216</Color>
+<Expression2><![CDATA[Sales]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<DatasetExpression>
+<Title><![CDATA[SalesFromAd]]></Title>
+<Expression><![CDATA[my_dataset1]]></Expression>
+<Color>-65536</Color>
+<Expression2><![CDATA[SalesFromAd]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<DatasetExpression>
+<Title><![CDATA[SalesFromWOM]]></Title>
+<Expression><![CDATA[my_dataset2]]></Expression>
+<Color>-14513374</Color>
+<Expression2><![CDATA[SalesFromWOM]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<SamplesToKeep>200</SamplesToKeep>
+<TimeWindowExpression><![CDATA[10]]></TimeWindowExpression>
+<FillAreaUnderLine>false</FillAreaUnderLine>
+<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
+</TimePlot></Charts></ActiveObjectClass>
+	</ActiveObjectClasses>	
+	<DifferentialEquationsMethod>EULER</DifferentialEquationsMethod>
+	<MixedEquationsMethod>RK45_NEWTON</MixedEquationsMethod>
+	<AlgebraicEquationsMethod>MODIFIED_NEWTON</AlgebraicEquationsMethod>
+	<AbsoluteAccuracy>1.0E-5</AbsoluteAccuracy>
+	<FixedTimeStep>0.001</FixedTimeStep>
+	<RelativeAccuracy>1.0E-5</RelativeAccuracy>
+	<TimeAccuracy>1.0E-5</TimeAccuracy>
+	<Frame>
+		<Width>1000</Width>
+		<Height>600</Height>
+	</Frame>
+	<Database>
+		<Logging>false</Logging>
+		<AutoExport>false</AutoExport>
+		<ImportSettings>
+		</ImportSettings>
+		<ExportSettings>
+			<ExportExcelFilePath><![CDATA[]]></ExportExcelFilePath>
+		</ExportSettings>
+	</Database>
+	
+	<RunConfiguration ActiveObjectClassId="1521362387521">
+		<Id>1521362387658</Id>
+		<Name><![CDATA[RunConfiguration]]></Name>
+		<ModelTimeProperties>
+			<StopOption><![CDATA[Stop at specified time]]></StopOption>
+			<InitialDate><![CDATA[1521331200000]]></InitialDate>	
+			<InitialTime><![CDATA[0.0]]></InitialTime>	
+			<FinalDate><![CDATA[1524009600000]]></FinalDate>	
+			<FinalTime><![CDATA[10.0]]></FinalTime>	
+		</ModelTimeProperties>
+		<AnimationProperties>
+			<StopNever>true</StopNever>
+			<ExecutionMode>realTimeScaled</ExecutionMode>
+			<RealTimeScale>1.0</RealTimeScale>
+			<EnableZoomAndPanning>true</EnableZoomAndPanning>
+			<Maximized>false</Maximized>
+		</AnimationProperties>
+		<Inputs>		
+		</Inputs>
+		<Outputs>
+		</Outputs>
+	</RunConfiguration>
+	<Experiments>	
+		<!--   =========   Simulation Experiment   ========  -->
+		<SimulationExperiment ActiveObjectClassId="1521362387521">
+			<Id>1521362387655</Id>
+			<Name><![CDATA[Simulation]]></Name>
+			<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+			<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+			<IconTopGroupPersistent>true</IconTopGroupPersistent>
+			<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+			<MaximumMemory>512</MaximumMemory>
+			<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+			<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+			<SeedValue>1</SeedValue>
+			<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+			<VmArgs><![CDATA[]]></VmArgs>
+			<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+			<SnapshotFile/>
+
+			<Shapes>
+				<Text>
+					<Id>1521362387656</Id>
+					<Name><![CDATA[text]]></Name>
+					<X>40</X><Y>30</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+					<AsObject>true</AsObject>
+					<EmbeddedIcon>false</EmbeddedIcon>
+					<Z>0</Z>
+					<Rotation>0.0</Rotation>
+					<Color>-12490271</Color>
+					<Text><![CDATA[Bass_Diffusion]]></Text>
+					<Font>
+						<Name>SansSerif</Name>
+						<Size>24</Size>
+						<Style>0</Style>
+					</Font>
+					<Alignment>LEFT</Alignment>
+				</Text>
+			</Shapes>
+			<Controls>
+				<Control Type="Button">
+				 	<EmbeddedIcon>false</EmbeddedIcon>				
+					<Id>1521362387657</Id>
+					<Name><![CDATA[button]]></Name>
+					<X>40</X><Y>80</Y>
+					<Label><X>10</X><Y>0</Y></Label>
+					<PublicFlag>true</PublicFlag>
+					<PresentationFlag>true</PresentationFlag>
+					<ShowLabel>false</ShowLabel>
+					<BasicProperties Width="100" Height="30" AsObject="true">
+                        <EmbeddedIcon>false</EmbeddedIcon>				
+						<FillColor/>
+						<TextColor/>
+						<Enabled>true</Enabled>
+						<ActionCode><![CDATA[if ( getState() == IDLE )
+	run();
+getPresentation().setPresentable( getEngine().getRoot() );]]></ActionCode>
+					</BasicProperties>
+					<ExtendedProperties>
+						<Font Name="Dialog" Size="11" Style="0"/>
+						<LabelText><![CDATA[Run]]></LabelText>
+						<LabelCode><![CDATA[getState() == IDLE ?
+	"Run" :
+	"Top level agent"]]></LabelCode>
+					</ExtendedProperties>
+				</Control>
+			</Controls>
+
+			<Parameters>			
+				<Parameter>
+					<ParameterName><![CDATA[ContactRate]]></ParameterName>
+				</Parameter>
+				<Parameter>
+					<ParameterName><![CDATA[SalesFraction]]></ParameterName>
+				</Parameter>
+				<Parameter>
+					<ParameterName><![CDATA[AdEffectiveness]]></ParameterName>
+				</Parameter>
+			<Parameter>
+<ParameterName><![CDATA[TotalPopulation]]></ParameterName>
+</Parameter><Parameter>
+<ParameterName><![CDATA[exportCSV]]></ParameterName>
+</Parameter></Parameters>			
+			<PresentationProperties EnableAdaptiveFrameManagement="true" EnableAntiAliasing="true" EnableEnhancedModelElementsAnimation="true" ToolbarCustomizableAtRuntime="true">
+				<Maximized>false</Maximized>
+				<CloseConfirmation>false</CloseConfirmation>
+				<EnableZoomAndPanning>true</EnableZoomAndPanning>
+				<ExecutionMode><![CDATA[realTimeScaled]]></ExecutionMode>
+				<CpuRatio><![CDATA[ratio_1_2]]></CpuRatio>	        
+				<Title><![CDATA[Bass_Diffusion : Simulation]]></Title>	
+				<FramesPerSecond><![CDATA[20.0]]></FramesPerSecond>
+				<RealTimeScale>1.0</RealTimeScale>
+				<UIProperty Name="Experiment Progress" Value="false"/>
+				<UIProperty Name="Simulation Progress" Value="true"/>
+				<UIProperty Name="Statusbar Events Per Second" Value="false"/>
+				<UIProperty Name="Statusbar Frames Per Second" Value="false"/>
+				<UIProperty Name="Statusbar Memory" Value="true"/>
+				<UIProperty Name="Statusbar Model Date" Value="true"/>
+				<UIProperty Name="Statusbar Model Step" Value="false"/>
+				<UIProperty Name="Statusbar Model Time" Value="true"/>
+				<UIProperty Name="Statusbar Real Time Of Simulation" Value="false"/>
+				<UIProperty Name="Statusbar Status" Value="true"/>
+				<UIProperty Name="Toolbar Animation setup" Value="false"/>
+				<UIProperty Name="Toolbar Execution control" Value="true"/>
+				<UIProperty Name="Toolbar File" Value="false"/>
+				<UIProperty Name="Toolbar Model navigation" Value="true"/>
+				<UIProperty Name="Toolbar Time scale setup" Value="true"/>
+				<UIProperty Name="Toolbar View" Value="false"/>
+			</PresentationProperties>
+			<ModelTimeProperties>
+				<StopOption><![CDATA[Stop at specified time]]></StopOption>
+				<InitialDate><![CDATA[1521331200000]]></InitialDate>	
+				<InitialTime><![CDATA[0.0]]></InitialTime>	
+				<FinalDate><![CDATA[1524009600000]]></FinalDate>	
+				<FinalTime><![CDATA[10.0]]></FinalTime>	
+			</ModelTimeProperties>
+		</SimulationExperiment>
+		<!--   =========  Parameter Variation Experiment   ========  -->
+		<!--   =========  Parameter Variation Experiment   ========  -->
+		<ParamVariationExperiment ActiveObjectClassId="1521362387521">
+<Id>1765600000168</Id>
+<Name><![CDATA[AdEffectivenessSweep]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+<MaximumMemory>512</MaximumMemory>
+<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+<AfterSimulationRunCode><![CDATA[DataSet c = new DataSet(200);
+for (int i = 0; i < root.ClientsDS.size(); i++) c.add(root.ClientsDS.getX(i), root.ClientsDS.getY(i));
+DataSet s = new DataSet(200);
+for (int i = 0; i < root.SalesDS.size(); i++) s.add(root.SalesDS.getX(i), root.SalesDS.getY(i));
+String lbl = "Ad=" + format(root.AdEffectiveness);
+clientsPlot.addDataSet(c, lbl);
+salesPlot.addDataSet(s, lbl);
+finalClients.add(root.AdEffectiveness, root.Clients);
+double maxS = 0, tMax = 0;
+for (int i = 0; i < s.size(); i++) if (s.getY(i) > maxS) { maxS = s.getY(i); tMax = s.getX(i); }
+traceln("AdEffectiveness=" + root.AdEffectiveness + "  Clients(10)=" + root.Clients + "  sum=" + (root.Clients + root.PotentialClients));
+try {
+    java.io.File dir = new java.io.File("../results/anylogic");
+    dir.mkdirs();
+    java.io.File f = new java.io.File(dir, "bass_sweep_final.csv");
+    boolean append = sweepStarted;
+    java.io.PrintWriter w = new java.io.PrintWriter(new java.io.FileWriter(f, append));
+    if (!append) {
+        w.println("ad_effectiveness,clients_t10,potential_clients_t10,total_t10,max_sales,time_of_max_sales");
+        traceln("CSV results -> " + f.getAbsolutePath());
+    }
+    w.println((root.AdEffectiveness) + "," + (root.Clients) + "," + (root.PotentialClients) + "," + (root.Clients + root.PotentialClients) + "," + (maxS) + "," + (tMax));
+    w.close();
+    sweepStarted = true;
+} catch (Exception e) {
+    traceln("CSV export to bass_sweep_final.csv failed: " + e);
+}
+for (int i = 0; i < c.size(); i++) {
+try {
+    java.io.File dir = new java.io.File("../results/anylogic");
+    dir.mkdirs();
+    java.io.File f = new java.io.File(dir, "bass_sweep_trajectories.csv");
+    boolean append = trajStarted;
+    java.io.PrintWriter w = new java.io.PrintWriter(new java.io.FileWriter(f, append));
+    if (!append) {
+        w.println("ad_effectiveness,time_year,clients,sales");
+        traceln("CSV results -> " + f.getAbsolutePath());
+    }
+    w.println((root.AdEffectiveness) + "," + (c.getX(i)) + "," + (c.getY(i)) + "," + (s.getY(i)));
+    w.close();
+    trajStarted = true;
+} catch (Exception e) {
+    traceln("CSV export to bass_sweep_trajectories.csv failed: " + e);
+}
+}]]></AfterSimulationRunCode>
+<SeedValue>1</SeedValue>
+<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+<VmArgs><![CDATA[]]></VmArgs>
+<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+<SnapshotFile/>
+<Variables>
+<Variable Class="PlainVariable">
+<Id>1765600000140</Id>
+<Name><![CDATA[sweepStarted]]></Name>
+<X>-200</X><Y>40</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765600000147</Id>
+<Name><![CDATA[trajStarted]]></Name>
+<X>-200</X><Y>70</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+</Variables>
+<AnalysisData>
+<DataSet>
+<Id>1765600000154</Id>
+<Name><![CDATA[finalClients]]></Name>
+<X>-200</X><Y>100</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<FreezeXAxis>false</FreezeXAxis>
+<SamplesToKeep>100</SamplesToKeep>
+</DataSet>
+</AnalysisData>
+<Shapes>
+<Text>
+<Id>1765600000105</Id>
+<Name><![CDATA[pvTitle]]></Name>
+<X>40</X><Y>30</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-12156236</Color>
+<Text><![CDATA[AdEffectiveness sweep 0 .. 0.20 step 0.01 (21 runs, stop at t = 10)]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>18</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text>
+<Text>
+<Id>1765600000112</Id>
+<Name><![CDATA[pvCheck]]></Name>
+<X>40</X><Y>130</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[check]]></Text>
+<TextCode><![CDATA[finalClients.size() == 0 ? "Press Run" : "Runs finished: " + finalClients.size()
++ "\nClients at t=10 with AdEffectiveness = 0: " + format(finalClients.getY(0))
++ "\nClients at t=10 with AdEffectiveness = 0.20: " + format(finalClients.getY(finalClients.size() - 1))]]></TextCode>
+<Font>
+<Name>SansSerif</Name>
+<Size>12</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text>
+</Shapes>
+<Controls>
+<Control Type="Button">
+<EmbeddedIcon>false</EmbeddedIcon>
+<Id>1765600000161</Id>
+<Name><![CDATA[button]]></Name>
+<X>40</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<BasicProperties Width="100" Height="30" AsObject="true">
+<EmbeddedIcon>false</EmbeddedIcon>
+<FillColor/>
+<TextColor/>
+<Enabled>true</Enabled>
+<EnableExpression><![CDATA[getState() == IDLE]]></EnableExpression>
+<ActionCode><![CDATA[run();]]></ActionCode>
+</BasicProperties>
+<ExtendedProperties>
+<Font Name="Dialog" Size="11" Style="0"/>
+<LabelText><![CDATA[Run]]></LabelText>
+</ExtendedProperties>
+</Control>
+</Controls>
+<Charts>
+<Plot>
+<Id>1765600000119</Id>
+<Name><![CDATA[clientsPlot]]></Name>
+<X>40</X><Y>200</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>520</Width>
+<Height>340</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>440</Width>
+<Height>250</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<SamplesToKeep>100</SamplesToKeep>
+<HorScaleFromExpression><![CDATA[0]]></HorScaleFromExpression>
+<HorScaleToExpression><![CDATA[1]]></HorScaleToExpression>
+<HorScaleType>AUTO</HorScaleType>
+</Plot>
+<Plot>
+<Id>1765600000126</Id>
+<Name><![CDATA[salesPlot]]></Name>
+<X>580</X><Y>200</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>520</Width>
+<Height>340</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>440</Width>
+<Height>250</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<SamplesToKeep>100</SamplesToKeep>
+<HorScaleFromExpression><![CDATA[0]]></HorScaleFromExpression>
+<HorScaleToExpression><![CDATA[1]]></HorScaleToExpression>
+<HorScaleType>AUTO</HorScaleType>
+</Plot>
+<Plot>
+<Id>1765600000133</Id>
+<Name><![CDATA[finalClientsPlot]]></Name>
+<X>40</X><Y>560</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[YEAR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>520</Width>
+<Height>260</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>440</Width>
+<Height>170</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>false</ShowLegend>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<DatasetExpression>
+<Title><![CDATA[Clients at t = 10]]></Title>
+<Expression><![CDATA[finalClients]]></Expression>
+<Color>-29696</Color>
+<Expression2><![CDATA[0]]></Expression2>
+<Expression2Flag>false</Expression2Flag>
+<PointStyle>CIRCLE</PointStyle>
+<LineWidth>1.0</LineWidth>
+</DatasetExpression>
+<SamplesToKeep>100</SamplesToKeep>
+<HorScaleFromExpression><![CDATA[0]]></HorScaleFromExpression>
+<HorScaleToExpression><![CDATA[1]]></HorScaleToExpression>
+<HorScaleType>AUTO</HorScaleType>
+</Plot>
+</Charts>
+<AfterIterationCode><![CDATA[]]></AfterIterationCode>
+<AllowParallelEvaluations>false</AllowParallelEvaluations>
+<UseFreeformParameters>false</UseFreeformParameters>
+<NumberOfRuns>21</NumberOfRuns>
+<FreeformParamValue>
+<Id>1521362512388</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1521362527515</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1521362544425</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1765600000007</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1765600000021</Id>
+</FreeformParamValue>
+<RangeVariationParamValue>
+<Id>1521362512388</Id>
+<Type>FIXED</Type>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1521362527515</Id>
+<Type>FIXED</Type>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1521362544425</Id>
+<Type>RANGE</Type>
+<From Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</From>
+<To Class="CodeValue">
+<Code><![CDATA[0.2]]></Code>
+</To>
+<Step Class="CodeValue">
+<Code><![CDATA[0.01]]></Code>
+</Step>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1765600000007</Id>
+<Type>FIXED</Type>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1765600000021</Id>
+<Type>FIXED</Type>
+<Expression Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</Expression>
+</RangeVariationParamValue>
+<ModelTimeProperties>
+<StopOption><![CDATA[Stop at specified time]]></StopOption>
+<InitialDate><![CDATA[1765411200000]]></InitialDate>
+<InitialTime><![CDATA[0.0]]></InitialTime>
+<FinalDate><![CDATA[1765411200000]]></FinalDate>
+<FinalTime><![CDATA[10.0]]></FinalTime>
+</ModelTimeProperties>
+<PresentationProperties EnableAdaptiveFrameManagement="true" EnableAntiAliasing="true" EnableEnhancedModelElementsAnimation="true" ToolbarCustomizableAtRuntime="true">
+<Maximized>false</Maximized>
+<CloseConfirmation>false</CloseConfirmation>
+<EnableZoomAndPanning>true</EnableZoomAndPanning>
+<CpuRatio><![CDATA[ratio_1_2]]></CpuRatio>
+<Title><![CDATA[Bass_Diffusion : AdEffectivenessSweep]]></Title>
+<FramesPerSecond><![CDATA[20.0]]></FramesPerSecond>
+</PresentationProperties>
+<ReplicationsProperties>
+<UseReplication>false</UseReplication>
+<FixedReplicationsNumber>true</FixedReplicationsNumber>
+<ReplicationPerIteration>10</ReplicationPerIteration>
+<MinimumReplication>2</MinimumReplication>
+<MaximumReplication>10</MaximumReplication>
+<ConfidenceLevel>LEVEL_80</ConfidenceLevel>
+<ErrorPercent>0.5</ErrorPercent>
+<ExpressionForConfidenceComputation><![CDATA[0]]></ExpressionForConfidenceComputation>
+</ReplicationsProperties>
+</ParamVariationExperiment></Experiments>
+</Model>
+</AnyLogicWorkspace>

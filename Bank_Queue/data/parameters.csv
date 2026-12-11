@@ -1,0 +1,13 @@
+name,value,unit,where_in_model,source
+arrival_rate,0.75,customers per minute,Main.source rate,"05-银行排队系统实验指导书.pdf, stage 1 (45 per hour)"
+share_to_ATM,0.5,probability,Main.selectOutput probability,guide stage 3
+ATM_queue_capacity,15,customers waiting,Main parameter atmQueueCapacity -> queue.capacity,guide stage 1 step 3
+ATM_service_time,"triangular(1, 2, 4)","minutes (min, mode, max)",Main.ATM delayTime,guide stage 1 step 4
+ATM_capacity,1,customer,"Main.ATM (Delay, default capacity)",guide: one ATM
+share_leaving_after_ATM,0.7,probability,Main.afterATM probability,guide stage 4
+teller_queue_capacity,20,customers waiting,Main parameter tellerQueueCapacity -> service.queueCapacity,guide stage 3 step 1
+teller_service_time,"triangular(3, 5, 20)","minutes (min, mode, max)",Main.service delayTime,guide stage 3
+tellers,4,resource units,Main parameter nTellers -> tellers.capacity,guide stage 3 step 3
+queue_full_rule,balk,-,atmQueueCheck / tellerQueueCheck -> balkATM / balkTellers,assumption (guide is silent)
+model_time_unit,minute,-,Model properties,guide stage 1 step 2
+exportCSV,true,boolean,Main parameter exportCSV,project addition

@@ -1,0 +1,2 @@
+== Bass_Diffusion.alp: XML parsed; reference check: OK
+   javac on 28 extracted snippets + functions: OK

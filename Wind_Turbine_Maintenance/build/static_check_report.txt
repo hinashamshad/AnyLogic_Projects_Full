@@ -1,0 +1,2 @@
+== Wind_Turbine_Maintenance.alp: XML parsed; reference check: OK
+   javac on 61 extracted snippets + functions: OK

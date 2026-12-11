@@ -1,0 +1,15 @@
+name,value,unit,where_in_model,source
+TotalPopulation,10000,people,Main parameter,Example2.1 巴斯扩散（SD）模型.pdf
+PotentialClients(0),TotalPopulation,people,stock initial value,Example2.1 stage 1 step 4
+Clients(0),0,people,stock initial value,Example2.1
+AdEffectiveness,0.015,per year,Main parameter,Example2.1 stage 1
+ContactRate,100,contacts per person per year,Main parameter,Example2.1 stage 2
+SalesFraction,0.011,probability,Main parameter,Example2.1 stage 2
+SalesFromAd,AdEffectiveness * PotentialClients,people per year,auxiliary,Example2.1
+SalesFromWOM,Clients * ContactRate * SalesFraction * PotentialClients / TotalPopulation,people per year,auxiliary,Example2.1 stage 2; exercise sheet Q2
+Sales,SalesFromAd + SalesFromWOM,people per year,flow PotentialClients -> Clients,Example2.1
+stop_time,10,year,Simulation experiment,Example2.1 stage 2 step 7
+sweep_AdEffectiveness,0 to 0.20 step 0.01,-,AdEffectivenessSweep experiment,Example5.2 stage 1
+model_time_unit,year,-,Model properties,assumption (guide gives no unit)
+solver,"Euler, fixed step 0.001",-,Model properties,kept from the AnyLogic template model
+exportCSV,true (false in the sweep),boolean,Main parameter,project addition

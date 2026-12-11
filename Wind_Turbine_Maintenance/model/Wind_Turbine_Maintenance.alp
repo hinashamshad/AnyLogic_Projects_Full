@@ -1,0 +1,3333 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+*************************************************
+	         AnyLogic Project File 
+*************************************************	         
+-->
+<AnyLogicWorkspace WorkspaceVersion="1.9" AnyLogicVersion="8.3.2.201807061754" AlpVersion="8.3.1">
+<Model>
+	<Id>1765700000007</Id>
+	<Name><![CDATA[Wind_Turbine_Maintenance]]></Name>
+	<EngineVersion>6</EngineVersion>
+	<JavaPackageName><![CDATA[wind_turbine_maintenance]]></JavaPackageName>
+	<ModelTimeUnit><![CDATA[Hour]]></ModelTimeUnit>
+	<OptionLists>
+<OptionList>
+<Id>1765700000014</Id>
+<Name><![CDATA[TransportType]]></Name>
+<Option>
+<Id>1765700000021</Id>
+<Name><![CDATA[AUTO]]></Name>
+</Option>
+<Option>
+<Id>1765700000028</Id>
+<Name><![CDATA[AVIA]]></Name>
+</Option>
+</OptionList>
+</OptionLists><ActiveObjectClasses>
+		<!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000686</Id>
+<Name><![CDATA[Main]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<StartupCode><![CDATA[setTransportBase();]]></StartupCode>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000693</Id>
+<Name><![CDATA[1765700000693]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[1000]]></WidthCode>
+<HeightCode><![CDATA[600]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>RANDOM</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000700</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000707</ConnectionsId>
+<Variables><Variable Class="Parameter">
+<Id>1765700000742</Id>
+<Name><![CDATA[nHelicopters]]></Name>
+<X>-250</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[int]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[2]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765700000749</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="Parameter">
+<Id>1765700000756</Id>
+<Name><![CDATA[nTrucks]]></Name>
+<X>-250</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[int]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[5]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765700000763</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="Parameter">
+<Id>1765700000770</Id>
+<Name><![CDATA[exportCSV]]></Name>
+<X>-250</X><Y>110</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[boolean]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[true]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765700000777</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000784</Id>
+<Name><![CDATA[csvStarted]]></Name>
+<X>-250</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable></Variables><Events><Event>
+<Id>1765700000791</Id>
+<Name><![CDATA[dailyExport]]></Name>
+<X>-250</X><Y>450</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties TriggerType="timeout" Mode="cyclic">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[24]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[24]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<Condition><![CDATA[false]]></Condition>
+</Properties>
+<Action><![CDATA[exportDaily();]]></Action>
+</Event></Events><Functions><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000798</Id>
+<Name><![CDATA[exportDaily]]></Name>
+<X>-250</X><Y>250</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[if (!exportCSV) return;
+try {
+    java.io.File dir = new java.io.File("../results/anylogic");
+    dir.mkdirs();
+    java.io.File f = new java.io.File(dir, "wind_simulation_daily.csv");
+    boolean append = csvStarted;
+    java.io.PrintWriter w = new java.io.PrintWriter(new java.io.FileWriter(f, append));
+    if (!append) {
+        w.println("time_h,operating,scheduled_service,failure,helicopters_active,trucks_active,queue_auto,queue_avia,repairs,mean_failure_to_repair_h,downtime_share,helicopter_utilization,truck_utilization");
+        traceln("CSV results -> " + f.getAbsolutePath());
+    }
+    w.println((time()) + "," + (turbines.NOperating()) + "," + (turbines.NScheduled()) + "," + (turbines.NFailure()) + "," + (helicopters.NActive()) + "," + (trucks.NActive()) + "," + (center.autoRequests.size()) + "," + (center.aviaRequests.size()) + "," + (repairTimeData.count()) + "," + (repairTimeData.count() > 0 ? repairTimeData.mean() : 0) + "," + (failureFraction()) + "," + (helicopterUtilization()) + "," + (truckUtilization()));
+    w.close();
+    csvStarted = true;
+} catch (Exception e) {
+    traceln("CSV export to wind_simulation_daily.csv failed: " + e);
+}]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000805</Id>
+<Name><![CDATA[setTransportBase]]></Name>
+<X>-250</X><Y>130</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[center.setXY(500, 300);                 // maintenance centre in the middle of the 100 x 60 km area
+for (Helicopter h : helicopters) {
+    h.type = TransportType.AVIA;
+    h.setXY(center.getX(), center.getY());
+}
+for (Truck t : trucks) {
+    t.type = TransportType.AUTO;
+    t.setXY(center.getX(), center.getY());
+}]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000812</Id>
+<Name><![CDATA[helicopterUtilization]]></Name>
+<X>-250</X><Y>160</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[double s = 0;
+for (Helicopter h : helicopters) s += h.busyTime();
+return helicopters.size() == 0 || time() <= 0 ? 0 : s / (helicopters.size() * time());]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000819</Id>
+<Name><![CDATA[truckUtilization]]></Name>
+<X>-250</X><Y>190</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[double s = 0;
+for (Truck t : trucks) s += t.busyTime();
+return trucks.size() == 0 || time() <= 0 ? 0 : s / (trucks.size() * time());]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000826</Id>
+<Name><![CDATA[failureFraction]]></Name>
+<X>-250</X><Y>220</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[double s = 0;
+for (Turbine t : turbines) s += t.downTime();
+return time() <= 0 ? 0 : s / (turbines.size() * time());]]></Body>
+</Function></Functions><AnalysisData><Statistics>
+<Id>1765700000833</Id>
+<Name><![CDATA[repairTimeData]]></Name>
+<X>-250</X><Y>270</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<Discrete>true</Discrete>
+<ValueCode><![CDATA[]]></ValueCode>
+</Statistics></AnalysisData><AgentLinks>
+<AgentLink>
+<Id>1765700000707</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks><EmbeddedObjects><EmbeddedObject>
+<Id>0</Id>
+<Name><![CDATA[center]]></Name>
+<X>-250</X><Y>320</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<PresentationId>1765700000714</PresentationId>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[MC]]></ClassName>
+</ActiveObjectClass>
+<GenericParameterSubstitute>
+<GenericParameterSubstituteReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[MC]]></ClassName>
+<ItemName><![CDATA[1765700000343]]></ItemName>
+</GenericParameterSubstituteReference>
+</GenericParameterSubstitute>
+<Parameters>
+</Parameters>
+<ReplicationFlag>false</ReplicationFlag>
+<Replication Class="CodeValue">
+<Code><![CDATA[1]]></Code>
+</Replication>
+<CollectionType>ARRAY_LIST_BASED</CollectionType>
+<InEnvironment>true</InEnvironment>
+<InitialSpeedCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</InitialSpeedCode>
+<InitialLocationType>AT_ANIMATION_POSITION</InitialLocationType>
+<XCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</XCode>
+<YCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</YCode>
+<ZCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ZCode>
+<ColumnCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ColumnCode>
+<RowCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</RowCode>
+<LatitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LatitudeCode>
+<LongitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LongitudeCode>
+<LocationNameCode Class="CodeValue">
+<Code><![CDATA[""]]></Code>
+</LocationNameCode>
+<InitializationType>SPECIFIED_NUMBER</InitializationType>
+<InitializationDatabaseTableQuery>
+<TableReference>
+</TableReference>
+</InitializationDatabaseTableQuery>
+<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
+<QuantityColumn>
+</QuantityColumn>
+</EmbeddedObject><EmbeddedObject>
+<Id>0</Id>
+<Name><![CDATA[turbines]]></Name>
+<X>-250</X><Y>350</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<PresentationId>1765700000721</PresentationId>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Turbine]]></ClassName>
+</ActiveObjectClass>
+<GenericParameterSubstitute>
+<GenericParameterSubstituteReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Turbine]]></ClassName>
+<ItemName><![CDATA[1765700000413]]></ItemName>
+</GenericParameterSubstituteReference>
+</GenericParameterSubstitute>
+<Parameters>
+</Parameters>
+<ReplicationFlag>true</ReplicationFlag>
+<Replication Class="CodeValue">
+<Code><![CDATA[10]]></Code>
+</Replication>
+<CollectionType>ARRAY_LIST_BASED</CollectionType>
+<StatisticsItem>
+<Name><![CDATA[NOperating]]></Name>
+<Type>count</Type>
+<Expression><![CDATA[]]></Expression>
+<Condition><![CDATA[item.inState(item.Operating)]]></Condition>
+</StatisticsItem>
+<StatisticsItem>
+<Name><![CDATA[NScheduled]]></Name>
+<Type>count</Type>
+<Expression><![CDATA[]]></Expression>
+<Condition><![CDATA[item.inState(item.ScheduledService)]]></Condition>
+</StatisticsItem>
+<StatisticsItem>
+<Name><![CDATA[NFailure]]></Name>
+<Type>count</Type>
+<Expression><![CDATA[]]></Expression>
+<Condition><![CDATA[item.inState(item.Failure)]]></Condition>
+</StatisticsItem>
+<InEnvironment>true</InEnvironment>
+<InitialSpeedCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</InitialSpeedCode>
+<InitialLocationType>AT_ANIMATION_POSITION</InitialLocationType>
+<XCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</XCode>
+<YCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</YCode>
+<ZCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ZCode>
+<ColumnCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ColumnCode>
+<RowCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</RowCode>
+<LatitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LatitudeCode>
+<LongitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LongitudeCode>
+<LocationNameCode Class="CodeValue">
+<Code><![CDATA[""]]></Code>
+</LocationNameCode>
+<InitializationType>SPECIFIED_NUMBER</InitializationType>
+<InitializationDatabaseTableQuery>
+<TableReference>
+</TableReference>
+</InitializationDatabaseTableQuery>
+<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
+<QuantityColumn>
+</QuantityColumn>
+</EmbeddedObject><EmbeddedObject>
+<Id>0</Id>
+<Name><![CDATA[trucks]]></Name>
+<X>-250</X><Y>380</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<PresentationId>1765700000728</PresentationId>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Truck]]></ClassName>
+</ActiveObjectClass>
+<GenericParameterSubstitute>
+<GenericParameterSubstituteReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Truck]]></ClassName>
+<ItemName><![CDATA[1765700000252]]></ItemName>
+</GenericParameterSubstituteReference>
+</GenericParameterSubstitute>
+<Parameters>
+</Parameters>
+<ReplicationFlag>true</ReplicationFlag>
+<Replication Class="CodeValue">
+<Code><![CDATA[nTrucks]]></Code>
+</Replication>
+<CollectionType>ARRAY_LIST_BASED</CollectionType>
+<StatisticsItem>
+<Name><![CDATA[NActive]]></Name>
+<Type>count</Type>
+<Expression><![CDATA[]]></Expression>
+<Condition><![CDATA[!item.inState(item.AtCenter)]]></Condition>
+</StatisticsItem>
+<InEnvironment>true</InEnvironment>
+<InitialSpeedCode Class="CodeUnitValue">
+<Code><![CDATA[50]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[KPH]]></Unit>
+</InitialSpeedCode>
+<InitialLocationType>AT_ANIMATION_POSITION</InitialLocationType>
+<XCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</XCode>
+<YCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</YCode>
+<ZCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ZCode>
+<ColumnCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ColumnCode>
+<RowCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</RowCode>
+<LatitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LatitudeCode>
+<LongitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LongitudeCode>
+<LocationNameCode Class="CodeValue">
+<Code><![CDATA[""]]></Code>
+</LocationNameCode>
+<InitializationType>SPECIFIED_NUMBER</InitializationType>
+<InitializationDatabaseTableQuery>
+<TableReference>
+</TableReference>
+</InitializationDatabaseTableQuery>
+<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
+<QuantityColumn>
+</QuantityColumn>
+</EmbeddedObject><EmbeddedObject>
+<Id>0</Id>
+<Name><![CDATA[helicopters]]></Name>
+<X>-250</X><Y>410</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<PresentationId>1765700000735</PresentationId>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Helicopter]]></ClassName>
+</ActiveObjectClass>
+<GenericParameterSubstitute>
+<GenericParameterSubstituteReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Helicopter]]></ClassName>
+<ItemName><![CDATA[1765700000294]]></ItemName>
+</GenericParameterSubstituteReference>
+</GenericParameterSubstitute>
+<Parameters>
+</Parameters>
+<ReplicationFlag>true</ReplicationFlag>
+<Replication Class="CodeValue">
+<Code><![CDATA[nHelicopters]]></Code>
+</Replication>
+<CollectionType>ARRAY_LIST_BASED</CollectionType>
+<StatisticsItem>
+<Name><![CDATA[NActive]]></Name>
+<Type>count</Type>
+<Expression><![CDATA[]]></Expression>
+<Condition><![CDATA[!item.inState(item.AtCenter)]]></Condition>
+</StatisticsItem>
+<InEnvironment>true</InEnvironment>
+<InitialSpeedCode Class="CodeUnitValue">
+<Code><![CDATA[200]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[KPH]]></Unit>
+</InitialSpeedCode>
+<InitialLocationType>AT_ANIMATION_POSITION</InitialLocationType>
+<XCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</XCode>
+<YCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</YCode>
+<ZCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ZCode>
+<ColumnCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</ColumnCode>
+<RowCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</RowCode>
+<LatitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LatitudeCode>
+<LongitudeCode Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</LongitudeCode>
+<LocationNameCode Class="CodeValue">
+<Code><![CDATA[""]]></Code>
+</LocationNameCode>
+<InitializationType>SPECIFIED_NUMBER</InitializationType>
+<InitializationDatabaseTableQuery>
+<TableReference>
+</TableReference>
+</InitializationDatabaseTableQuery>
+<InitializationDatabaseType>ONE_AGENT_PER_DATABASE_RECORD</InitializationDatabaseType>
+<QuantityColumn>
+</QuantityColumn>
+</EmbeddedObject></EmbeddedObjects><Shapes><Rectangle>
+<Id>1765700000840</Id>
+<Name><![CDATA[area]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>2</LineWidth>
+<LineColor>-14513374</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<Width>1000</Width>
+<Height>600</Height>
+<Rotation>0.0</Rotation>
+<FillColor/>
+<FillMaterial>null</FillMaterial>
+</Rectangle><Text>
+<Id>1765700000847</Id>
+<Name><![CDATA[areaLabel]]></Name>
+<X>5</X><Y>605</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[100 km x 60 km  (100 px = 10 km)]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>11</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text><EmbeddedObjectPresentation>
+<Id>1765700000721</Id>
+<Name><![CDATA[turbines_presentation]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<DrawingMode>AGENT_CURRENT_POSITION</DrawingMode>
+<ScaleType>AUTOMATICALLY_CALCULATED</ScaleType>
+<GISScaleForRealEmbeddedObjectPresentationSize>1000</GISScaleForRealEmbeddedObjectPresentationSize>
+<GISScaleForFixedEmbeddedObjectPresentationSize>1000000000</GISScaleForFixedEmbeddedObjectPresentationSize>
+<Latitude>0.0</Latitude>
+<Longitude>0.0</Longitude>
+</EmbeddedObjectPresentation><EmbeddedObjectPresentation>
+<Id>1765700000714</Id>
+<Name><![CDATA[center_presentation]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<DrawingMode>AGENT_CURRENT_POSITION</DrawingMode>
+<ScaleType>AUTOMATICALLY_CALCULATED</ScaleType>
+<GISScaleForRealEmbeddedObjectPresentationSize>1000</GISScaleForRealEmbeddedObjectPresentationSize>
+<GISScaleForFixedEmbeddedObjectPresentationSize>1000000000</GISScaleForFixedEmbeddedObjectPresentationSize>
+<Latitude>0.0</Latitude>
+<Longitude>0.0</Longitude>
+</EmbeddedObjectPresentation><EmbeddedObjectPresentation>
+<Id>1765700000728</Id>
+<Name><![CDATA[trucks_presentation]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<DrawingMode>AGENT_CURRENT_POSITION</DrawingMode>
+<ScaleType>AUTOMATICALLY_CALCULATED</ScaleType>
+<GISScaleForRealEmbeddedObjectPresentationSize>1000</GISScaleForRealEmbeddedObjectPresentationSize>
+<GISScaleForFixedEmbeddedObjectPresentationSize>1000000000</GISScaleForFixedEmbeddedObjectPresentationSize>
+<Latitude>0.0</Latitude>
+<Longitude>0.0</Longitude>
+</EmbeddedObjectPresentation><EmbeddedObjectPresentation>
+<Id>1765700000735</Id>
+<Name><![CDATA[helicopters_presentation]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<DrawingMode>AGENT_CURRENT_POSITION</DrawingMode>
+<ScaleType>AUTOMATICALLY_CALCULATED</ScaleType>
+<GISScaleForRealEmbeddedObjectPresentationSize>1000</GISScaleForRealEmbeddedObjectPresentationSize>
+<GISScaleForFixedEmbeddedObjectPresentationSize>1000000000</GISScaleForFixedEmbeddedObjectPresentationSize>
+<Latitude>0.0</Latitude>
+<Longitude>0.0</Longitude>
+</EmbeddedObjectPresentation><Text>
+<Id>1765700000854</Id>
+<Name><![CDATA[legend]]></Name>
+<X>1030</X><Y>10</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[green = operating   yellow = waiting for / in scheduled service   red = failed]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>11</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text><Text>
+<Id>1765700000861</Id>
+<Name><![CDATA[statsText]]></Name>
+<X>1030</X><Y>40</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[stats]]></Text>
+<TextCode><![CDATA["Mean time from failure to repair: " + (repairTimeData.count() > 0 ? String.format("%.1f", repairTimeData.mean()) : "-") + " h"
++ "   (repairs: " + repairTimeData.count() + ")"
++ "\nActive helicopters: " + helicopters.NActive() + " of " + helicopters.size()
++ "   active trucks: " + trucks.NActive() + " of " + trucks.size()
++ "\nQueued requests: AUTO " + center.autoRequests.size() + ", AVIA " + center.aviaRequests.size()
++ "\nTurbine downtime share: " + String.format("%.1f %%", 100 * failureFraction())
++ "\nHelicopter utilization: " + String.format("%.0f %%", 100 * helicopterUtilization())
++ "   truck utilization: " + String.format("%.0f %%", 100 * truckUtilization())]]></TextCode>
+<Font>
+<Name>SansSerif</Name>
+<Size>12</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text></Shapes><Charts><TimeStackChart>
+<Id>1765700000868</Id>
+<Name><![CDATA[turbineStates]]></Name>
+<X>1030</X><Y>190</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>true</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[6]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>480</Width>
+<Height>230</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>400</Width>
+<Height>140</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>
+<TimeWindowUnits>MODEL_TIME_UNIT</TimeWindowUnits>
+<TimeWindowExpression><![CDATA[8760]]></TimeWindowExpression>
+<DatasetExpression>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-16711936</Color>
+<Expression2><![CDATA[turbines.NOperating()]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<Title><![CDATA[Operating]]></Title>
+</DatasetExpression>
+<DatasetExpression>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-10496</Color>
+<Expression2><![CDATA[turbines.NScheduled()]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<Title><![CDATA[Scheduled service]]></Title>
+</DatasetExpression>
+<DatasetExpression>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-65536</Color>
+<Expression2><![CDATA[turbines.NFailure()]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<Title><![CDATA[Failure]]></Title>
+</DatasetExpression>
+<SamplesToKeep>1500</SamplesToKeep>
+<VerScaleToExpression><![CDATA[10]]></VerScaleToExpression>
+<VerScaleType>FIXED</VerScaleType>
+<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
+</TimeStackChart><TimePlot>
+<Id>1765700000875</Id>
+<Name><![CDATA[activeHelicopters]]></Name>
+<X>1030</X><Y>430</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>true</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[6]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>480</Width>
+<Height>200</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>400</Width>
+<Height>110</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<TimeWindowsMovementType>MOVEMENT_WITH_TIME</TimeWindowsMovementType>
+<TimeWindowUnits>MODEL_TIME_UNIT</TimeWindowUnits>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>true</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<DatasetExpression>
+<Title><![CDATA[Helicopters away from base]]></Title>
+<Expression><![CDATA[my_dataset]]></Expression>
+<Color>-29696</Color>
+<Expression2><![CDATA[helicopters.NActive()]]></Expression2>
+<Expression2Flag>true</Expression2Flag>
+<PointStyle>NONE</PointStyle>
+<LineWidth>2.0</LineWidth>
+</DatasetExpression>
+<SamplesToKeep>1500</SamplesToKeep>
+<TimeWindowExpression><![CDATA[8760]]></TimeWindowExpression>
+<FillAreaUnderLine>false</FillAreaUnderLine>
+<LabelFormat>MODEL_TIME_UNITS</LabelFormat>
+</TimePlot></Charts></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000035</Id>
+<Name><![CDATA[ServiceRequest]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000042</Id>
+<Name><![CDATA[1765700000042]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000049</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000056</ConnectionsId>
+<Variables><Variable Class="Parameter">
+<Id>1765700000063</Id>
+<Name><![CDATA[type]]></Name>
+<X>50</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[TransportType]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<ParameterEditor>
+<Id>1765700000070</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="Parameter">
+<Id>1765700000077</Id>
+<Name><![CDATA[turbine]]></Name>
+<X>50</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[Turbine]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<ParameterEditor>
+<Id>1765700000084</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000091</Id>
+<Name><![CDATA[requestTime]]></Name>
+<X>50</X><Y>110</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable></Variables><AgentLinks>
+<AgentLink>
+<Id>1765700000056</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000098</Id>
+<Name><![CDATA[Transport]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000105</Id>
+<Name><![CDATA[1765700000105]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[50]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[KPH]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000112</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000119</ConnectionsId>
+<Variables><Variable Class="PlainVariable">
+<Id>1765700000189</Id>
+<Name><![CDATA[type]]></Name>
+<X>400</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[TransportType]]></Type>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000196</Id>
+<Name><![CDATA[request]]></Name>
+<X>400</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[ServiceRequest]]></Type>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000203</Id>
+<Name><![CDATA[busyHours]]></Name>
+<X>400</X><Y>110</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000210</Id>
+<Name><![CDATA[tripStart]]></Name>
+<X>400</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000217</Id>
+<Name><![CDATA[nJobs]]></Name>
+<X>400</X><Y>170</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[int]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable></Variables><StatechartElements><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000126</Id>
+<Name><![CDATA[AtCenter]]></Name>
+<X>100</X><Y>100</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="140" Height="40">
+<EntryAction><![CDATA[// back at the maintenance centre: take the oldest waiting request of my type (FIFO)
+if (type != null && request == null && mainAgent().center != null) {
+    LinkedList<ServiceRequest> list = type == TransportType.AUTO
+        ? mainAgent().center.autoRequests : mainAgent().center.aviaRequests;
+    if (!list.isEmpty()) {
+        ServiceRequest r = list.removeFirst();
+        r.turbine.sendTransport(this, r);
+    }
+}]]></EntryAction>
+<FillColor>-2894893</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000133</Id>
+<Name><![CDATA[MovingToTurbine]]></Name>
+<X>100</X><Y>200</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="140" Height="40">
+<FillColor>-663885</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000140</Id>
+<Name><![CDATA[Servicing]]></Name>
+<X>100</X><Y>300</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="140" Height="40">
+<FillColor>-4144960</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000147</Id>
+<Name><![CDATA[MovingToMC]]></Name>
+<X>100</X><Y>400</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="140" Height="40">
+<FillColor>-663885</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="EntryPoint" ParentState="ROOT_NODE">
+<Id>1765700000154</Id>
+<Name><![CDATA[statechart]]></Name>
+<X>170</X><Y>70</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>30</Y></Point>
+</Points>
+<Properties Target="1765700000126">
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000161</Id>
+<Name><![CDATA[dispatched]]></Name>
+<X>150</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>60</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000126" Target="1765700000133" Trigger="message">
+<Action><![CDATA[tripStart = time();
+moveTo(msg.turbine.getX(), msg.turbine.getY());]]></Action>
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[ServiceRequest]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000168</Id>
+<Name><![CDATA[arrivedAtTurbine]]></Name>
+<X>150</X><Y>240</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>60</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000133" Target="1765700000140" Trigger="arrival">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000175</Id>
+<Name><![CDATA[serviceDone]]></Name>
+<X>150</X><Y>340</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>60</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000140" Target="1765700000147" Trigger="timeout">
+<Action><![CDATA[ServiceRequest done = request;
+request = null;
+nJobs++;
+done.turbine.serviceCompleted(done);   // turbine decides what this completion clears
+moveTo(mainAgent().center.getX(), mainAgent().center.getY());]]></Action>
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[type == TransportType.AVIA ? uniform(10, 20) : 10]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000182</Id>
+<Name><![CDATA[arrivedAtCenter]]></Name>
+<X>250</X><Y>420</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>40</X><Y>0</Y></Point>
+<Point><X>40</X><Y>-300</Y></Point>
+<Point><X>-10</X><Y>-300</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000147" Target="1765700000126" Trigger="arrival">
+<Action><![CDATA[busyHours += time() - tripStart;]]></Action>
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement></StatechartElements><Functions><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[Main]]></ReturnType>
+<Id>1765700000224</Id>
+<Name><![CDATA[mainAgent]]></Name>
+<X>400</X><Y>220</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[return (Main) getOwner();]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[boolean]]></ReturnType>
+<Id>1765700000231</Id>
+<Name><![CDATA[isAvailable]]></Name>
+<X>400</X><Y>250</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[return inState(AtCenter) && request == null;]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000238</Id>
+<Name><![CDATA[busyTime]]></Name>
+<X>400</X><Y>280</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[return busyHours + (inState(AtCenter) ? 0 : time() - tripStart);]]></Body>
+</Function></Functions><AgentLinks>
+<AgentLink>
+<Id>1765700000119</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000245</Id>
+<Name><![CDATA[Truck]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<ExtendsReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Transport]]></ClassName>
+</ExtendsReference>
+<StartupCode><![CDATA[type = TransportType.AUTO;]]></StartupCode>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000252</Id>
+<Name><![CDATA[1765700000252]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[50]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[KPH]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000259</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000266</ConnectionsId>
+<AgentLinks>
+<AgentLink>
+<Id>1765700000266</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks><ContainerLinks>
+<ContainerLink>
+<Id>1765700000280</Id>
+<Name><![CDATA[main]]></Name>
+<X>50</X><Y>-100</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Main]]></ClassName>
+</ActiveObjectClass>
+</ContainerLink>
+</ContainerLinks><Shapes><Rectangle>
+<Id>1765700000273</Id>
+<Name><![CDATA[truckShape]]></Name>
+<X>-6</X><Y>-4</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor>-16777088</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<Width>12</Width>
+<Height>8</Height>
+<Rotation>0.0</Rotation>
+<FillColor>-14774017</FillColor>
+<FillMaterial>null</FillMaterial>
+</Rectangle></Shapes></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000287</Id>
+<Name><![CDATA[Helicopter]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<ExtendsReference>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Transport]]></ClassName>
+</ExtendsReference>
+<StartupCode><![CDATA[type = TransportType.AVIA;]]></StartupCode>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000294</Id>
+<Name><![CDATA[1765700000294]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[200]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[KPH]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000301</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000308</ConnectionsId>
+<AgentLinks>
+<AgentLink>
+<Id>1765700000308</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks><ContainerLinks>
+<ContainerLink>
+<Id>1765700000329</Id>
+<Name><![CDATA[main]]></Name>
+<X>50</X><Y>-100</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Main]]></ClassName>
+</ActiveObjectClass>
+</ContainerLink>
+</ContainerLinks><Shapes><Oval>
+<Id>1765700000315</Id>
+<Name><![CDATA[heliBody]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>5</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<RadiusX>6</RadiusX>
+<RadiusY>4</RadiusY>
+<Rotation>0.0</Rotation>
+<FillColor>-29696</FillColor>
+<FillMaterial>null</FillMaterial>
+</Oval><Line>
+<Id>1765700000322</Id>
+<Name><![CDATA[rotor]]></Name>
+<X>-9</X><Y>-5</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>2</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<BeginArrowSize>1</BeginArrowSize>
+<BeginArrowStyle>0</BeginArrowStyle>
+<EndArrowSize>1</EndArrowSize>
+<EndArrowStyle>0</EndArrowStyle>
+<Dx>18</Dx>
+<Dy>0</Dy>
+<Dz>0</Dz>
+</Line></Shapes></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000336</Id>
+<Name><![CDATA[MC]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000343</Id>
+<Name><![CDATA[1765700000343]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000350</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000357</ConnectionsId>
+<Variables><Variable Class="CollectionVariable">
+<Id>1765700000364</Id>
+<Name><![CDATA[autoRequests]]></Name>
+<X>50</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" AccessType="public" StaticVariable="false">
+<CollectionClass><![CDATA[LinkedList]]></CollectionClass>
+<ElementClass><![CDATA[ServiceRequest]]></ElementClass>
+<ValueElementClass><![CDATA[String]]></ValueElementClass>
+</Properties>
+</Variable><Variable Class="CollectionVariable">
+<Id>1765700000371</Id>
+<Name><![CDATA[aviaRequests]]></Name>
+<X>50</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" AccessType="public" StaticVariable="false">
+<CollectionClass><![CDATA[LinkedList]]></CollectionClass>
+<ElementClass><![CDATA[ServiceRequest]]></ElementClass>
+<ValueElementClass><![CDATA[String]]></ValueElementClass>
+</Properties>
+</Variable></Variables><Functions><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[Transport]]></ReturnType>
+<Id>1765700000378</Id>
+<Name><![CDATA[findTransport]]></Name>
+<X>50</X><Y>120</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Parameter>
+<Name><![CDATA[request]]></Name>
+<Type><![CDATA[ServiceRequest]]></Type>
+</Parameter>
+<Body><![CDATA[if (request.type == TransportType.AUTO) {
+    for (Truck t : main.trucks)
+        if (t.isAvailable()) return t;          // idle truck at the centre
+} else {
+    for (Helicopter h : main.helicopters)
+        if (h.isAvailable()) return h;          // idle helicopter at the centre
+}
+return null;                                     // nothing free: caller queues the request]]></Body>
+</Function></Functions><AgentLinks>
+<AgentLink>
+<Id>1765700000357</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks><ContainerLinks>
+<ContainerLink>
+<Id>1765700000399</Id>
+<Name><![CDATA[main]]></Name>
+<X>50</X><Y>-100</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Main]]></ClassName>
+</ActiveObjectClass>
+</ContainerLink>
+</ContainerLinks><Shapes><Rectangle>
+<Id>1765700000385</Id>
+<Name><![CDATA[base]]></Name>
+<X>-14</X><Y>-10</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>2</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<Width>28</Width>
+<Height>20</Height>
+<Rotation>0.0</Rotation>
+<FillColor>-2894893</FillColor>
+<FillMaterial>null</FillMaterial>
+</Rectangle><Text>
+<Id>1765700000392</Id>
+<Name><![CDATA[baseLabel]]></Name>
+<X>-10</X><Y>-6</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[MC]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>10</Size>
+<Style>1</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text></Shapes></ActiveObjectClass><!--   =========   Active Object Class   ========  --><ActiveObjectClass>
+<Id>1765700000406</Id>
+<Name><![CDATA[Turbine]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<Generic>false</Generic>
+<GenericParameter>
+<Id>1765700000413</Id>
+<Name><![CDATA[1765700000413]]></Name>
+<GenericParameterValue Class="CodeValue">
+<Code><![CDATA[T extends Agent]]></Code>
+</GenericParameterValue>
+<GenericParameterLabel><![CDATA[Generic parameter:]]></GenericParameterLabel>
+</GenericParameter>
+<FlowChartsUsage>ENTITY</FlowChartsUsage>
+<SamplesToKeep>100</SamplesToKeep>
+<LimitNumberOfArrayElements>false</LimitNumberOfArrayElements>
+<ElementsLimitValue>100</ElementsLimitValue>
+<MakeDefaultViewArea>true</MakeDefaultViewArea>
+<SceneGridColor/>
+<SceneBackgroundColor/>
+<AgentProperties>
+<SpaceType>CONTINUOUS</SpaceType>
+<EnvironmentDefinesInitialLocation>true</EnvironmentDefinesInitialLocation>
+<RotateAnimationTowardsMovement>false</RotateAnimationTowardsMovement>
+<RotateAnimationVertically>false</RotateAnimationVertically>
+<VelocityCode Class="CodeUnitValue">
+<Code><![CDATA[10]]></Code>
+<Unit Class="SpeedUnits"><![CDATA[MPS]]></Unit>
+</VelocityCode>
+</AgentProperties>
+<EnvironmentProperties>
+<EnableSteps>false</EnableSteps>
+<StepDurationCode Class="CodeUnitValue">
+<Code><![CDATA[1.0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</StepDurationCode>
+<SpaceType>CONTINUOUS</SpaceType>
+<WidthCode><![CDATA[500]]></WidthCode>
+<HeightCode><![CDATA[500]]></HeightCode>
+<ZHeightCode><![CDATA[0]]></ZHeightCode>
+<ColumnsCountCode><![CDATA[100]]></ColumnsCountCode>
+<RowsCountCode><![CDATA[100]]></RowsCountCode>
+<NeigborhoodType>MOORE</NeigborhoodType>
+<LayoutType>USER_DEF</LayoutType>
+<LayoutTypeApplyOnStartup>true</LayoutTypeApplyOnStartup>
+<NetworkType>USER_DEF</NetworkType>
+<NetworkTypeApplyOnStartup>true</NetworkTypeApplyOnStartup>
+<ConnectionsPerAgentCode><![CDATA[2]]></ConnectionsPerAgentCode>
+<ConnectionsRangeCode><![CDATA[50]]></ConnectionsRangeCode>
+<NeighborLinkFractionCode><![CDATA[0.95]]></NeighborLinkFractionCode>
+<MCode><![CDATA[10]]></MCode>
+</EnvironmentProperties>
+<DatasetsCreationProperties>
+<AutoCreate>false</AutoCreate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+</DatasetsCreationProperties>
+<ScaleRuler>
+<Id>1765700000420</Id>
+<Name><![CDATA[scale]]></Name>
+<X>0</X><Y>-150</Y>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>false</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<Length>100</Length>
+<Rotation>0</Rotation>
+<ScaleType>BASED_ON_LENGTH</ScaleType>
+<ModelLength>10000</ModelLength>
+<LengthUnits>METER</LengthUnits>
+<Scale>10</Scale>
+<InheritedFromParentAgentType>true</InheritedFromParentAgentType>
+</ScaleRuler>
+<ConnectionsId>1765700000427</ConnectionsId>
+<Variables><Variable Class="Parameter">
+<Id>1765700000518</Id>
+<Name><![CDATA[MTTF]]></Name>
+<X>650</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[double]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[250]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765700000525</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="Parameter">
+<Id>1765700000532</Id>
+<Name><![CDATA[serviceTimeout]]></Name>
+<X>650</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" ModificatorType="STATIC">
+<Type><![CDATA[double]]></Type>
+<UnitType><![CDATA[NONE]]></UnitType>
+<SdArray>false</SdArray>
+<DefaultValue Class="CodeValue">
+<Code><![CDATA[2*week()]]></Code>
+</DefaultValue>
+<ParameterEditor>
+<Id>1765700000539</Id>
+<EditorContolType>TEXT_BOX</EditorContolType>
+<MinSliderValue><![CDATA[0]]></MinSliderValue>
+<MaxSliderValue><![CDATA[100]]></MaxSliderValue>
+<DelimeterType>NO_DELIMETER</DelimeterType>
+</ParameterEditor>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000546</Id>
+<Name><![CDATA[operating]]></Name>
+<X>650</X><Y>120</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[true]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000553</Id>
+<Name><![CDATA[waitingForService]]></Name>
+<X>650</X><Y>150</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000560</Id>
+<Name><![CDATA[failTime]]></Name>
+<X>650</X><Y>180</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000567</Id>
+<Name><![CDATA[failHours]]></Name>
+<X>650</X><Y>210</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000574</Id>
+<Name><![CDATA[activeAutoRequest]]></Name>
+<X>650</X><Y>240</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[ServiceRequest]]></Type>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000581</Id>
+<Name><![CDATA[activeAviaRequest]]></Name>
+<X>650</X><Y>270</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[ServiceRequest]]></Type>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000588</Id>
+<Name><![CDATA[nFailures]]></Name>
+<X>650</X><Y>300</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[int]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000595</Id>
+<Name><![CDATA[nScheduled]]></Name>
+<X>650</X><Y>330</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[int]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable><Variable Class="PlainVariable">
+<Id>1765700000602</Id>
+<Name><![CDATA[nSkippedSchedules]]></Name>
+<X>650</X><Y>360</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[int]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[0]]></Code>
+</InitialValue>
+</Properties>
+</Variable></Variables><StatechartElements><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000434</Id>
+<Name><![CDATA[Operating]]></Name>
+<X>100</X><Y>100</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="160" Height="40">
+<EntryAction><![CDATA[operating = true;
+waitingForService = false;]]></EntryAction>
+<FillColor>-16711936</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000441</Id>
+<Name><![CDATA[ScheduledService]]></Name>
+<X>400</X><Y>100</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="160" Height="40">
+<EntryAction><![CDATA[operating = true;
+waitingForService = true;]]></EntryAction>
+<FillColor>-10496</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="State" ParentState="ROOT_NODE">
+<Id>1765700000448</Id>
+<Name><![CDATA[Failure]]></Name>
+<X>250</X><Y>300</Y>
+<Label><X>10</X><Y>10</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties Width="160" Height="40">
+<EntryAction><![CDATA[operating = false;
+waitingForService = true;
+failTime = time();
+nFailures++;
+sendRequest(TransportType.AVIA);]]></EntryAction>
+<FillColor>-65536</FillColor>
+</Properties>
+</StatechartElement><StatechartElement Class="Branch" ParentState="ROOT_NODE">
+<Id>1765700000455</Id>
+<Name><![CDATA[afterRepair]]></Name>
+<X>330</X><Y>420</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Properties>
+</Properties>
+</StatechartElement><StatechartElement Class="EntryPoint" ParentState="ROOT_NODE">
+<Id>1765700000462</Id>
+<Name><![CDATA[statechart]]></Name>
+<X>180</X><Y>70</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>30</Y></Point>
+</Points>
+<Properties Target="1765700000434">
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000469</Id>
+<Name><![CDATA[scheduled]]></Name>
+<X>260</X><Y>110</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>140</X><Y>0</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000434" Target="1765700000441" Trigger="message">
+<Action><![CDATA[nScheduled++;
+sendRequest(TransportType.AUTO);]]></Action>
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[String]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[equalsTo]]></FilterType>
+<EqualsExpression><![CDATA["scheduled"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000476</Id>
+<Name><![CDATA[serviced]]></Name>
+<X>400</X><Y>130</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>-140</X><Y>0</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000441" Target="1765700000434" Trigger="message">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[String]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[equalsTo]]></FilterType>
+<EqualsExpression><![CDATA["serviced"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000483</Id>
+<Name><![CDATA[failure]]></Name>
+<X>160</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>180</Y></Point>
+<Point><X>90</X><Y>180</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000434" Target="1765700000448" Trigger="rate">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1 / MTTF]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000490</Id>
+<Name><![CDATA[failureWhileWaiting]]></Name>
+<X>480</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>180</Y></Point>
+<Point><X>-70</X><Y>180</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000441" Target="1765700000448" Trigger="rate">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1 / week()]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000497</Id>
+<Name><![CDATA[repaired]]></Name>
+<X>330</X><Y>340</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>0</X><Y>80</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000448" Target="1765700000455" Trigger="message">
+<Action><![CDATA[double dt = time() - failTime;
+failHours += dt;
+main.repairTimeData.add(dt);]]></Action>
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[String]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[equalsTo]]></FilterType>
+<EqualsExpression><![CDATA["repaired"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000504</Id>
+<Name><![CDATA[backToWaiting]]></Name>
+<X>330</X><Y>420</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>200</X><Y>0</Y></Point>
+<Point><X>200</X><Y>-280</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000455" Target="1765700000441" Trigger="timeout">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[activeAutoRequest != null]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>false</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement><StatechartElement Class="Transition" ParentState="ROOT_NODE">
+<Id>1765700000511</Id>
+<Name><![CDATA[backToOperating]]></Name>
+<X>330</X><Y>420</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<Points>
+<Point><X>0</X><Y>0</Y></Point>
+<Point><X>-200</X><Y>0</Y></Point>
+<Point><X>-200</X><Y>-280</Y></Point>
+</Points>
+<IconOffset>20.0</IconOffset>
+<Properties Source="1765700000455" Target="1765700000434" Trigger="timeout">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Condition><![CDATA[true]]></Condition>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<MessageType><![CDATA[Object]]></MessageType>
+<DefaultTransition>true</DefaultTransition>
+<FilterType><![CDATA[unconditionally]]></FilterType>
+<EqualsExpression><![CDATA["text"]]></EqualsExpression>
+<SatisfiesExpression><![CDATA[true]]></SatisfiesExpression>
+</Properties>
+</StatechartElement></StatechartElements><Events><Event>
+<Id>1765700000609</Id>
+<Name><![CDATA[scheduledRepair]]></Name>
+<X>650</X><Y>400</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties TriggerType="timeout" Mode="cyclic">
+<Timeout Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</Timeout>
+<Rate Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="RateUnits"><![CDATA[PER_HOUR]]></Unit>
+</Rate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[1 + getIndex() * day()]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[serviceTimeout]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<Condition><![CDATA[false]]></Condition>
+</Properties>
+<Action><![CDATA[// one scheduled request at a time; skip this cycle if the previous one is still open
+if (activeAutoRequest == null) statechart.fireEvent("scheduled");
+else nSkippedSchedules++;]]></Action>
+</Event></Events><Functions><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000616</Id>
+<Name><![CDATA[sendRequest]]></Name>
+<X>650</X><Y>440</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Parameter>
+<Name><![CDATA[type]]></Name>
+<Type><![CDATA[TransportType]]></Type>
+</Parameter>
+<Body><![CDATA[ServiceRequest r = new ServiceRequest();
+r.type = type;
+r.turbine = this;
+r.requestTime = time();
+if (type == TransportType.AUTO) activeAutoRequest = r; else activeAviaRequest = r;
+Transport t = main.center.findTransport(r);
+if (t != null)
+    sendTransport(t, r);                         // free vehicle: dispatch now
+else if (type == TransportType.AUTO)
+    main.center.autoRequests.addLast(r);         // otherwise wait in the FIFO queue of its type
+else
+    main.center.aviaRequests.addLast(r);]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000623</Id>
+<Name><![CDATA[sendTransport]]></Name>
+<X>650</X><Y>470</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Parameter>
+<Name><![CDATA[t]]></Name>
+<Type><![CDATA[Transport]]></Type>
+</Parameter>
+<Parameter>
+<Name><![CDATA[request]]></Name>
+<Type><![CDATA[ServiceRequest]]></Type>
+</Parameter>
+<Body><![CDATA[t.request = request;                     // reserve the vehicle immediately
+t.statechart.fireEvent(request);         // vehicle leaves on this message]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>VOID</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000630</Id>
+<Name><![CDATA[serviceCompleted]]></Name>
+<X>650</X><Y>500</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Parameter>
+<Name><![CDATA[r]]></Name>
+<Type><![CDATA[ServiceRequest]]></Type>
+</Parameter>
+<Body><![CDATA[// Only the request that is currently open for this turbine may change its state.
+if (r == activeAviaRequest) {
+    activeAviaRequest = null;
+    statechart.fireEvent("repaired");    // emergency repair finished
+} else if (r == activeAutoRequest) {
+    activeAutoRequest = null;
+    statechart.fireEvent("serviced");    // scheduled maintenance finished (ignored while in Failure)
+}]]></Body>
+</Function><Function AccessType="default" StaticFunction="false">
+<ReturnModificator>RETURNS_VALUE</ReturnModificator>
+<ReturnType><![CDATA[double]]></ReturnType>
+<Id>1765700000637</Id>
+<Name><![CDATA[downTime]]></Name>
+<X>650</X><Y>530</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Body><![CDATA[return failHours + (inState(Failure) ? time() - failTime : 0);]]></Body>
+</Function></Functions><AgentLinks>
+<AgentLink>
+<Id>1765700000427</Id>
+<Name><![CDATA[connections]]></Name>
+<X>50</X><Y>-50</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<HandleReceiveInConnections>false</HandleReceiveInConnections>
+<AgentLinkType>COLLECTION_OF_LINKS</AgentLinkType>
+<AgentLinkBidirectional>true</AgentLinkBidirectional>
+<MessageType><![CDATA[Object]]></MessageType>
+<LineStyle>SOLID</LineStyle>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineZOrder>UNDER_AGENTS</LineZOrder>
+<LineArrow>NONE</LineArrow>
+<LineArrowPosition>END</LineArrowPosition>
+</AgentLink>
+</AgentLinks><ContainerLinks>
+<ContainerLink>
+<Id>1765700000679</Id>
+<Name><![CDATA[main]]></Name>
+<X>50</X><Y>-100</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<ActiveObjectClass>
+<PackageName><![CDATA[wind_turbine_maintenance]]></PackageName>
+<ClassName><![CDATA[Main]]></ClassName>
+</ActiveObjectClass>
+</ContainerLink>
+</ContainerLinks><Shapes><Oval>
+<Id>1765700000644</Id>
+<Name><![CDATA[stateCircle]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>5</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor/>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<RadiusX>10</RadiusX>
+<RadiusY>10</RadiusY>
+<Rotation>0.0</Rotation>
+<FillColor>-16744448</FillColor>
+<FillColorCode><![CDATA[operating ? (waitingForService ? yellow : green) : red]]></FillColorCode>
+<FillMaterial>null</FillMaterial>
+</Oval><Line>
+<Id>1765700000651</Id>
+<Name><![CDATA[tower]]></Name>
+<X>0</X><Y>0</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>2</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<BeginArrowSize>1</BeginArrowSize>
+<BeginArrowStyle>0</BeginArrowStyle>
+<EndArrowSize>1</EndArrowSize>
+<EndArrowStyle>0</EndArrowStyle>
+<Dx>0</Dx>
+<Dy>-18</Dy>
+<Dz>0</Dz>
+</Line><Line>
+<Id>1765700000658</Id>
+<Name><![CDATA[blade1]]></Name>
+<X>0</X><Y>-18</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<BeginArrowSize>1</BeginArrowSize>
+<BeginArrowStyle>0</BeginArrowStyle>
+<EndArrowSize>1</EndArrowSize>
+<EndArrowStyle>0</EndArrowStyle>
+<Dx>7</Dx>
+<Dy>-5</Dy>
+<Dz>0</Dz>
+</Line><Line>
+<Id>1765700000665</Id>
+<Name><![CDATA[blade2]]></Name>
+<X>0</X><Y>-18</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<BeginArrowSize>1</BeginArrowSize>
+<BeginArrowStyle>0</BeginArrowStyle>
+<EndArrowSize>1</EndArrowSize>
+<EndArrowStyle>0</EndArrowStyle>
+<Dx>-7</Dx>
+<Dy>-5</Dy>
+<Dz>0</Dz>
+</Line><Line>
+<Id>1765700000672</Id>
+<Name><![CDATA[blade3]]></Name>
+<X>0</X><Y>-18</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<ZHeight>10</ZHeight>
+<LineWidth>1</LineWidth>
+<LineColor>-16777216</LineColor>
+<LineMaterial>null</LineMaterial>
+<LineStyle>SOLID</LineStyle>
+<BeginArrowSize>1</BeginArrowSize>
+<BeginArrowStyle>0</BeginArrowStyle>
+<EndArrowSize>1</EndArrowSize>
+<EndArrowStyle>0</EndArrowStyle>
+<Dx>0</Dx>
+<Dy>8</Dy>
+<Dz>0</Dz>
+</Line></Shapes></ActiveObjectClass><!--   =========   Active Object Class   ========  --></ActiveObjectClasses>	
+	<DifferentialEquationsMethod>EULER</DifferentialEquationsMethod>
+	<MixedEquationsMethod>RK45_NEWTON</MixedEquationsMethod>
+	<AlgebraicEquationsMethod>MODIFIED_NEWTON</AlgebraicEquationsMethod>
+	<AbsoluteAccuracy>1.0E-5</AbsoluteAccuracy>
+	<FixedTimeStep>0.001</FixedTimeStep>
+	<RelativeAccuracy>1.0E-5</RelativeAccuracy>
+	<TimeAccuracy>1.0E-5</TimeAccuracy>
+	<Frame>
+		<Width>1000</Width>
+		<Height>600</Height>
+	</Frame>
+	<Database>
+		<Logging>false</Logging>
+		<AutoExport>false</AutoExport>
+		<ImportSettings>
+		</ImportSettings>
+		<ExportSettings>
+			<ExportExcelFilePath><![CDATA[]]></ExportExcelFilePath>
+		</ExportSettings>
+	</Database>
+	
+	<RunConfiguration ActiveObjectClassId="1765700000686">
+<Id>1765700000882</Id>
+<Name><![CDATA[RunConfiguration]]></Name>
+<ModelTimeProperties>
+<StopOption><![CDATA[Stop at specified time]]></StopOption>
+<InitialDate><![CDATA[1765411200000]]></InitialDate>
+<InitialTime><![CDATA[0.0]]></InitialTime>
+<FinalDate><![CDATA[1765411200000]]></FinalDate>
+<FinalTime><![CDATA[8760.0]]></FinalTime>
+</ModelTimeProperties>
+<AnimationProperties>
+<StopNever>true</StopNever>
+<ExecutionMode>realTimeScaled</ExecutionMode>
+<RealTimeScale>1.0</RealTimeScale>
+<EnableZoomAndPanning>true</EnableZoomAndPanning>
+<Maximized>false</Maximized>
+</AnimationProperties>
+<Inputs>
+</Inputs>
+<Outputs>
+</Outputs>
+</RunConfiguration><Experiments>	
+		<!--   =========   Simulation Experiment   ========  --><SimulationExperiment ActiveObjectClassId="1765700000686">
+<Id>1765700000903</Id>
+<Name><![CDATA[Simulation]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+<MaximumMemory>512</MaximumMemory>
+<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+<SeedValue>1</SeedValue>
+<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+<VmArgs><![CDATA[]]></VmArgs>
+<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+<SnapshotFile/>
+<Shapes>
+<Text>
+<Id>1765700000910</Id>
+<Name><![CDATA[text]]></Name>
+<X>40</X><Y>30</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-12156236</Color>
+<Text><![CDATA[Wind_Turbine_Maintenance]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>24</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text>
+</Shapes>
+<Controls>
+<Control Type="Button">
+<EmbeddedIcon>false</EmbeddedIcon>
+<Id>1765700000917</Id>
+<Name><![CDATA[button]]></Name>
+<X>40</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<BasicProperties Width="100" Height="30" AsObject="true">
+<EmbeddedIcon>false</EmbeddedIcon>
+<FillColor/>
+<TextColor/>
+<Enabled>true</Enabled>
+<ActionCode><![CDATA[if ( getState() == IDLE )
+run();
+getPresentation().setPresentable( getEngine().getRoot() );]]></ActionCode>
+</BasicProperties>
+<ExtendedProperties>
+<Font Name="Dialog" Size="11" Style="0"/>
+<LabelText><![CDATA[Run]]></LabelText>
+</ExtendedProperties>
+</Control>
+</Controls>
+<Parameters>
+<Parameter>
+<ParameterName><![CDATA[nHelicopters]]></ParameterName>
+</Parameter>
+<Parameter>
+<ParameterName><![CDATA[nTrucks]]></ParameterName>
+</Parameter>
+<Parameter>
+<ParameterName><![CDATA[exportCSV]]></ParameterName>
+</Parameter>
+</Parameters>
+<PresentationProperties EnableAdaptiveFrameManagement="true" EnableAntiAliasing="true" EnableEnhancedModelElementsAnimation="true" ToolbarCustomizableAtRuntime="true">
+<Maximized>false</Maximized>
+<CloseConfirmation>false</CloseConfirmation>
+<EnableZoomAndPanning>true</EnableZoomAndPanning>
+<ExecutionMode><![CDATA[realTimeScaled]]></ExecutionMode>
+<CpuRatio><![CDATA[ratio_1_2]]></CpuRatio>
+<Title><![CDATA[Wind_Turbine_Maintenance : Simulation]]></Title>
+<FramesPerSecond><![CDATA[20.0]]></FramesPerSecond>
+<RealTimeScale>100.0</RealTimeScale>
+<UIProperty Name="Experiment Progress" Value="false"/>
+<UIProperty Name="Simulation Progress" Value="true"/>
+<UIProperty Name="Statusbar Events Per Second" Value="false"/>
+<UIProperty Name="Statusbar Frames Per Second" Value="false"/>
+<UIProperty Name="Statusbar Memory" Value="true"/>
+<UIProperty Name="Statusbar Model Date" Value="true"/>
+<UIProperty Name="Statusbar Model Step" Value="false"/>
+<UIProperty Name="Statusbar Model Time" Value="true"/>
+<UIProperty Name="Statusbar Real Time Of Simulation" Value="false"/>
+<UIProperty Name="Statusbar Status" Value="true"/>
+<UIProperty Name="Toolbar Animation setup" Value="false"/>
+<UIProperty Name="Toolbar Execution control" Value="true"/>
+<UIProperty Name="Toolbar File" Value="false"/>
+<UIProperty Name="Toolbar Model navigation" Value="true"/>
+<UIProperty Name="Toolbar Time scale setup" Value="true"/>
+<UIProperty Name="Toolbar View" Value="false"/>
+</PresentationProperties>
+<ModelTimeProperties>
+<StopOption><![CDATA[Stop at specified time]]></StopOption>
+<InitialDate><![CDATA[1765411200000]]></InitialDate>
+<InitialTime><![CDATA[0.0]]></InitialTime>
+<FinalDate><![CDATA[1765411200000]]></FinalDate>
+<FinalTime><![CDATA[8760.0]]></FinalTime>
+</ModelTimeProperties>
+</SimulationExperiment><!--   =========  Parameter Variation Experiment   ========  --><ParamVariationExperiment ActiveObjectClassId="1765700000686">
+<Id>1765700001001</Id>
+<Name><![CDATA[HelicopterComparison]]></Name>
+<ClientAreaTopLeft><X>0</X><Y>0</Y></ClientAreaTopLeft>
+<PresentationTopGroupPersistent>true</PresentationTopGroupPersistent>
+<IconTopGroupPersistent>true</IconTopGroupPersistent>
+<CommandLineArguments><![CDATA[]]></CommandLineArguments>
+<MaximumMemory>512</MaximumMemory>
+<RandomNumberGenerationType>fixedSeed</RandomNumberGenerationType>
+<CustomGeneratorCode>new Random()</CustomGeneratorCode>
+<AfterSimulationRunCode><![CDATA[int h = root.nHelicopters;
+double m = root.repairTimeData.count() > 0 ? root.repairTimeData.mean() : 0;
+resultDS.add(h, m);
+sumRepair[h] += m;
+sumDown[h] += root.failureFraction();
+sumHeli[h] += root.helicopterUtilization();
+sumTruck[h] += root.truckUtilization();
+nRuns[h]++;
+traceln("helicopters=" + h + " replication " + nRuns[h] + ": mean failure-to-repair = " + String.format("%.2f", m)
+    + " h, repairs = " + root.repairTimeData.count() + ", downtime share = " + String.format("%.3f", root.failureFraction()));
+int nf = 0, ns = 0, skipped = 0;
+for (Turbine tb : root.turbines) { nf += tb.nFailures; ns += tb.nScheduled; skipped += tb.nSkippedSchedules; }
+try {
+    java.io.File dir = new java.io.File("../results/anylogic");
+    dir.mkdirs();
+    java.io.File f = new java.io.File(dir, "wind_helicopter_comparison_runs.csv");
+    boolean append = runsStarted;
+    java.io.PrintWriter w = new java.io.PrintWriter(new java.io.FileWriter(f, append));
+    if (!append) {
+        w.println("helicopters,trucks,replication,repairs,mean_failure_to_repair_h,downtime_share,helicopter_utilization,truck_utilization,failures,scheduled_services,skipped_schedules");
+        traceln("CSV results -> " + f.getAbsolutePath());
+    }
+    w.println((h) + "," + (root.nTrucks) + "," + (nRuns[h]) + "," + (root.repairTimeData.count()) + "," + (m) + "," + (root.failureFraction()) + "," + (root.helicopterUtilization()) + "," + (root.truckUtilization()) + "," + (nf) + "," + (ns) + "," + (skipped));
+    w.close();
+    runsStarted = true;
+} catch (Exception e) {
+    traceln("CSV export to wind_helicopter_comparison_runs.csv failed: " + e);
+}]]></AfterSimulationRunCode>
+<SeedValue>1</SeedValue>
+<SelectionModeForSimultaneousEvents>LIFO</SelectionModeForSimultaneousEvents>
+<VmArgs><![CDATA[]]></VmArgs>
+<LoadRootFromSnapshot>false</LoadRootFromSnapshot>
+<SnapshotFile/>
+<Variables>
+<Variable Class="PlainVariable">
+<Id>1765700000924</Id>
+<Name><![CDATA[sumRepair]]></Name>
+<X>-200</X><Y>50</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double[]]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[new double[4]]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765700000931</Id>
+<Name><![CDATA[sumDown]]></Name>
+<X>-200</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double[]]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[new double[4]]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765700000938</Id>
+<Name><![CDATA[sumHeli]]></Name>
+<X>-200</X><Y>110</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double[]]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[new double[4]]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765700000945</Id>
+<Name><![CDATA[sumTruck]]></Name>
+<X>-200</X><Y>140</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[double[]]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[new double[4]]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765700000952</Id>
+<Name><![CDATA[nRuns]]></Name>
+<X>-200</X><Y>170</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[int[]]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[new int[4]]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+<Variable Class="PlainVariable">
+<Id>1765700000959</Id>
+<Name><![CDATA[runsStarted]]></Name>
+<X>-200</X><Y>200</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<Properties SaveInSnapshot="true" Constant="false" AccessType="public" StaticVariable="false">
+<Type><![CDATA[boolean]]></Type>
+<InitialValue Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</InitialValue>
+</Properties>
+</Variable>
+</Variables>
+<AnalysisData>
+<DataSet>
+<Id>1765700000966</Id>
+<Name><![CDATA[resultDS]]></Name>
+<X>-200</X><Y>220</Y>
+<Label><X>15</X><Y>0</Y></Label>
+<PublicFlag>false</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>true</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<FreezeXAxis>false</FreezeXAxis>
+<SamplesToKeep>100</SamplesToKeep>
+</DataSet>
+</AnalysisData>
+<Shapes>
+<Text>
+<Id>1765700000973</Id>
+<Name><![CDATA[pvTitle]]></Name>
+<X>40</X><Y>30</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-12156236</Color>
+<Text><![CDATA[Helicopter fleet size 1 / 2 / 3, 10 replications each, 8760 h]]></Text>
+<Font>
+<Name>SansSerif</Name>
+<Size>18</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text>
+<Text>
+<Id>1765700000980</Id>
+<Name><![CDATA[results]]></Name>
+<X>40</X><Y>130</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<DrawMode>SHAPE_DRAW_2D3D</DrawMode>
+<AsObject>true</AsObject>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Z>0</Z>
+<Rotation>0.0</Rotation>
+<Color>-16777216</Color>
+<Text><![CDATA[results]]></Text>
+<TextCode><![CDATA[nRuns[1] + nRuns[2] + nRuns[3] == 0 ? "Press Run (3 settings x 10 replications x 8760 h)" :
+  "Helicopters | runs | mean failure-to-repair (h) | downtime share | heli util. | truck util."
++ "\n1 | " + nRuns[1] + " | " + String.format("%.1f", sumRepair[1] / max(1, nRuns[1])) + " | " + String.format("%.1f %%", 100 * sumDown[1] / max(1, nRuns[1])) + " | " + String.format("%.0f %%", 100 * sumHeli[1] / max(1, nRuns[1])) + " | " + String.format("%.0f %%", 100 * sumTruck[1] / max(1, nRuns[1]))
++ "\n2 | " + nRuns[2] + " | " + String.format("%.1f", sumRepair[2] / max(1, nRuns[2])) + " | " + String.format("%.1f %%", 100 * sumDown[2] / max(1, nRuns[2])) + " | " + String.format("%.0f %%", 100 * sumHeli[2] / max(1, nRuns[2])) + " | " + String.format("%.0f %%", 100 * sumTruck[2] / max(1, nRuns[2]))
++ "\n3 | " + nRuns[3] + " | " + String.format("%.1f", sumRepair[3] / max(1, nRuns[3])) + " | " + String.format("%.1f %%", 100 * sumDown[3] / max(1, nRuns[3])) + " | " + String.format("%.0f %%", 100 * sumHeli[3] / max(1, nRuns[3])) + " | " + String.format("%.0f %%", 100 * sumTruck[3] / max(1, nRuns[3]))
++ "\nGuide reference (20 runs, Python): 1 heli ~21.8 h, 2 heli ~15.3 h, 3 heli ~14.8 h"]]></TextCode>
+<Font>
+<Name>SansSerif</Name>
+<Size>12</Size>
+<Style>0</Style>
+</Font>
+<Alignment>LEFT</Alignment>
+</Text>
+</Shapes>
+<Controls>
+<Control Type="Button">
+<EmbeddedIcon>false</EmbeddedIcon>
+<Id>1765700000994</Id>
+<Name><![CDATA[button]]></Name>
+<X>40</X><Y>80</Y>
+<Label><X>10</X><Y>0</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<BasicProperties Width="100" Height="30" AsObject="true">
+<EmbeddedIcon>false</EmbeddedIcon>
+<FillColor/>
+<TextColor/>
+<Enabled>true</Enabled>
+<EnableExpression><![CDATA[getState() == IDLE]]></EnableExpression>
+<ActionCode><![CDATA[run();]]></ActionCode>
+</BasicProperties>
+<ExtendedProperties>
+<Font Name="Dialog" Size="11" Style="0"/>
+<LabelText><![CDATA[Run]]></LabelText>
+</ExtendedProperties>
+</Control>
+</Controls>
+<Charts>
+<Plot>
+<Id>1765700000987</Id>
+<Name><![CDATA[resultPlot]]></Name>
+<X>40</X><Y>260</Y>
+<Label><X>0</X><Y>-10</Y></Label>
+<PublicFlag>true</PublicFlag>
+<PresentationFlag>true</PresentationFlag>
+<ShowLabel>false</ShowLabel>
+<AutoUpdate>false</AutoUpdate>
+<OccurrenceAtTime>true</OccurrenceAtTime>
+<OccurrenceDate>1765411200000</OccurrenceDate>
+<OccurrenceTime Class="CodeUnitValue">
+<Code><![CDATA[0]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</OccurrenceTime>
+<RecurrenceCode Class="CodeUnitValue">
+<Code><![CDATA[1]]></Code>
+<Unit Class="TimeUnits"><![CDATA[HOUR]]></Unit>
+</RecurrenceCode>
+<EmbeddedIcon>false</EmbeddedIcon>
+<Width>520</Width>
+<Height>300</Height>
+<BackgroundColor/>
+<BorderColor/>
+<ChartArea>
+<XOffset>50</XOffset>
+<YOffset>30</YOffset>
+<Width>440</Width>
+<Height>210</Height>
+<BackgroundColor>-1</BackgroundColor>
+<BorderColor>-16777216</BorderColor>
+<GridColor>-12566464</GridColor>
+</ChartArea>
+<Legend>
+<Place>SOUTH</Place>
+<TextColor>-16777216</TextColor>
+<Size>30</Size>
+</Legend>
+<Labels>
+<HorLabelsPosition>DEFAULT</HorLabelsPosition>
+<VerLabelsPosition>DEFAULT</VerLabelsPosition>
+<TextColor>-12566464</TextColor>
+</Labels>
+<Persistent>true</Persistent>
+<ShowLegend>true</ShowLegend>
+<VerScaleFromExpression><![CDATA[0]]></VerScaleFromExpression>
+<VerScaleToExpression><![CDATA[1]]></VerScaleToExpression>
+<VerScaleType>AUTO</VerScaleType>
+<DrawLine>false</DrawLine>
+<Interpolation>LINEAR</Interpolation>
+<DatasetExpression>
+<Title><![CDATA[Mean failure-to-repair time (h) per replication]]></Title>
+<Expression><![CDATA[resultDS]]></Expression>
+<Color>-29696</Color>
+<Expression2><![CDATA[0]]></Expression2>
+<Expression2Flag>false</Expression2Flag>
+<PointStyle>CIRCLE</PointStyle>
+<LineWidth>0.0</LineWidth>
+</DatasetExpression>
+<SamplesToKeep>100</SamplesToKeep>
+<HorScaleFromExpression><![CDATA[0]]></HorScaleFromExpression>
+<HorScaleToExpression><![CDATA[1]]></HorScaleToExpression>
+<HorScaleType>AUTO</HorScaleType>
+</Plot>
+</Charts>
+<AfterIterationCode><![CDATA[]]></AfterIterationCode>
+<AllowParallelEvaluations>false</AllowParallelEvaluations>
+<UseFreeformParameters>false</UseFreeformParameters>
+<NumberOfRuns>3</NumberOfRuns>
+<FreeformParamValue>
+<Id>1765700000742</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1765700000756</Id>
+</FreeformParamValue>
+<FreeformParamValue>
+<Id>1765700000770</Id>
+</FreeformParamValue>
+<RangeVariationParamValue>
+<Id>1765700000742</Id>
+<Type>RANGE</Type>
+<From Class="CodeValue">
+<Code><![CDATA[1]]></Code>
+</From>
+<To Class="CodeValue">
+<Code><![CDATA[3]]></Code>
+</To>
+<Step Class="CodeValue">
+<Code><![CDATA[1]]></Code>
+</Step>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1765700000756</Id>
+<Type>FIXED</Type>
+</RangeVariationParamValue>
+<RangeVariationParamValue>
+<Id>1765700000770</Id>
+<Type>FIXED</Type>
+<Expression Class="CodeValue">
+<Code><![CDATA[false]]></Code>
+</Expression>
+</RangeVariationParamValue>
+<ModelTimeProperties>
+<StopOption><![CDATA[Stop at specified time]]></StopOption>
+<InitialDate><![CDATA[1765411200000]]></InitialDate>
+<InitialTime><![CDATA[0.0]]></InitialTime>
+<FinalDate><![CDATA[1765411200000]]></FinalDate>
+<FinalTime><![CDATA[8760.0]]></FinalTime>
+</ModelTimeProperties>
+<PresentationProperties EnableAdaptiveFrameManagement="true" EnableAntiAliasing="true" EnableEnhancedModelElementsAnimation="true" ToolbarCustomizableAtRuntime="true">
+<Maximized>false</Maximized>
+<CloseConfirmation>false</CloseConfirmation>
+<EnableZoomAndPanning>true</EnableZoomAndPanning>
+<CpuRatio><![CDATA[ratio_1_2]]></CpuRatio>
+<Title><![CDATA[Wind_Turbine_Maintenance : HelicopterComparison]]></Title>
+<FramesPerSecond><![CDATA[20.0]]></FramesPerSecond>
+</PresentationProperties>
+<ReplicationsProperties>
+<UseReplication>true</UseReplication>
+<FixedReplicationsNumber>true</FixedReplicationsNumber>
+<ReplicationPerIteration>10</ReplicationPerIteration>
+<MinimumReplication>2</MinimumReplication>
+<MaximumReplication>10</MaximumReplication>
+<ConfidenceLevel>LEVEL_80</ConfidenceLevel>
+<ErrorPercent>0.5</ErrorPercent>
+<ExpressionForConfidenceComputation><![CDATA[0]]></ExpressionForConfidenceComputation>
+</ReplicationsProperties>
+</ParamVariationExperiment></Experiments>
+</Model>
+</AnyLogicWorkspace>
